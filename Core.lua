@@ -1,10 +1,11 @@
 local ADDON_NAME, FQJ = ...
-_G.ForeverQuestJournal_NS = FQJ
+_G.ForeverQuestAtlas_NS = FQJ
 
 FQJ.ADDON_NAME = ADDON_NAME
-FQJ.VERSION = "1.5.0"
+FQJ.TITLE = "Forever Quest Atlas"
+FQJ.VERSION = "1.5.1"
 FQJ.Zones = FQJ.Zones or {}
-FQJ.MEDIA = "Interface\\AddOns\\ForeverQuestJournal\\Media\\"
+FQJ.MEDIA = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\"
 FQJ.MAIN_FRAME_STRATA = "DIALOG"
 FQJ.MAIN_FRAME_LEVEL = 20
 
@@ -121,10 +122,17 @@ function FQJ.BringToFront()
     FQJ.Frame:Raise()
 end
 
-function FQJ.YieldToNewWindow()
+function FQJ.YieldToNewWindow(window)
     if not FQJ.Frame or not FQJ.Frame:IsShown() then return end
     if FQJ.Frame.languageMenu then FQJ.Frame.languageMenu:Hide() end
-    FQJ.Frame:SetFrameStrata("MEDIUM")
+    local strata = window and window:GetFrameStrata()
+    local behind = "MEDIUM"
+    if strata == "MEDIUM" then
+        behind = "LOW"
+    elseif strata == "LOW" or strata == "BACKGROUND" then
+        behind = "BACKGROUND"
+    end
+    FQJ.Frame:SetFrameStrata(behind)
     FQJ.Frame:SetFrameLevel(10)
 end
 
@@ -149,8 +157,8 @@ end
 
 local function InstallJournalCoordination()
     local dungeonJournal = ForeverDungeonJournalFrame
-    if not dungeonJournal or dungeonJournal.FQJCoordinationHooked then return end
-    dungeonJournal.FQJCoordinationHooked = true
+    if not dungeonJournal or dungeonJournal.ForeverQuestAtlasCoordinationHooked then return end
+    dungeonJournal.ForeverQuestAtlasCoordinationHooked = true
     dungeonJournal:HookScript("OnShow", function()
         if FQJ.Frame and FQJ.Frame:IsShown() then
             FQJ.YieldToNewWindow()
@@ -158,23 +166,23 @@ local function InstallJournalCoordination()
     end)
 end
 
-SLASH_FOREVERQUESTJOURNAL1 = "/fqj"
-SLASH_FOREVERQUESTJOURNAL2 = "/questjournal"
-SlashCmdList.FOREVERQUESTJOURNAL = FQJ.Toggle
+SLASH_FOREVERQUESTATLAS1 = "/fqa"
+SLASH_FOREVERQUESTATLAS2 = "/questatlas"
+SlashCmdList.FOREVERQUESTATLAS = FQJ.Toggle
 
-function ForeverQuestJournal_OnAddonCompartmentClick() FQJ.Toggle() end
-function ForeverQuestJournal_OnAddonCompartmentEnter(button)
+function ForeverQuestAtlas_OnAddonCompartmentClick() FQJ.Toggle() end
+function ForeverQuestAtlas_OnAddonCompartmentEnter(button)
     GameTooltip:SetOwner(button, "ANCHOR_LEFT")
-    GameTooltip:SetText("Forever Quest Journal")
+    GameTooltip:SetText(FQJ.TITLE)
     GameTooltip:AddLine("Browse quests by zone.", 1, 1, 1)
     GameTooltip:Show()
 end
-function ForeverQuestJournal_OnAddonCompartmentLeave() GameTooltip:Hide() end
+function ForeverQuestAtlas_OnAddonCompartmentLeave() GameTooltip:Hide() end
 
 eventFrame:SetScript("OnEvent", function(_, event, arg1)
     if event == "ADDON_LOADED" and arg1 == ADDON_NAME then
-        ForeverQuestJournalCharacterDB = ForeverQuestJournalCharacterDB or { language = "enUS" }
-        FQJ.DB = ForeverQuestJournalCharacterDB
+        ForeverQuestAtlasCharacterDB = ForeverQuestAtlasCharacterDB or { language = "enUS" }
+        FQJ.DB = ForeverQuestAtlasCharacterDB
         FQJ.DB.language = FQJ.DB.language or "enUS"
         if FQJ.DB.showMapQuestPins == nil then FQJ.DB.showMapQuestPins = true end
         InstallJournalCoordination()

@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Forever Quest Atlas
+## Notes: A clean zone-by-zone quest journal for WoW Forever.
+## Author: Frederick
+## Version: 1.5.1
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariablesPerCharacter: ForeverQuestAtlasCharacterDB
+## AddonCompartmentFunc: ForeverQuestAtlas_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverQuestAtlas_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverQuestAtlas_OnAddonCompartmentLeave
+
+Core.lua
+Data\Zones.lua
+Data\ZoneArt.lua
+QuestTree.lua
+MapPin.lua
+UI.lua
+Minimap.lua

@@ -1,8 +1,8 @@
-Forever Quest Journal 1.5.0
+Forever Quest Atlas 1.5.1
 
 Complete English/French zone browser for WoW Forever.
 
-Open with /fqj, /questjournal, the AddOn Compartment, or the draggable
+Open with /fqa, /questatlas, the AddOn Compartment, or the draggable
 minimap button.
 
 Features
@@ -34,7 +34,7 @@ Features
   quests that share the same giver or location into one readable marker.
 - A world-map toggle hides or restores all available-quest markers and remembers
   the setting for each character.
-- Forever Quest Journal and Dungeon Journal can remain open together; the
+- Forever Quest Atlas and Dungeon Journal can remain open together; the
   most recently opened journal is shown intact above the other.
 
 Data notes

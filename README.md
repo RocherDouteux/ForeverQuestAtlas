@@ -1,4 +1,4 @@
-# Forever Quest Journal
+# Forever Quest Atlas
 
 A clean, zone-by-zone quest journal for **World of Warcraft: Forever**, styled
 to sit naturally beside Forever Dungeon Journal.
@@ -29,15 +29,15 @@ zones.
 
 ## Installation
 
-1. Download `ForeverQuestJournal-1.5.0.zip` from the latest release.
+1. Download the `ForeverQuestAtlas` install ZIP.
 2. Extract it into your WoW Forever `Interface/AddOns` directory.
-3. Confirm that the final path is `Interface/AddOns/ForeverQuestJournal`.
+3. Confirm that the final path is `Interface/AddOns/ForeverQuestAtlas`.
 4. Restart the game or enter `/reload`.
 
 Open the journal from its minimap button, the AddOn Compartment, or with:
 
 ```text
-/fqj
+/fqa
 ```
 
 ## Compatibility

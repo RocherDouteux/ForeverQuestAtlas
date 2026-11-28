@@ -1,7 +1,7 @@
 local _, FQJ = ...
 
 local COLORS = { completed = { 0.22, 0.72, 0.30 }, active = { 0.28, 0.70, 1.00 }, unfinished = { 0.86, 0.78, 0.62 } }
-local ICON_PATH = "Interface\\AddOns\\ForeverQuestJournal\\Media\\Icons\\"
+local ICON_PATH = FQJ.MEDIA .. "Icons\\"
 local ICONS = {
     giver = ICON_PATH .. "QuestGiver",
     objective = ICON_PATH .. "Objective",
@@ -890,12 +890,12 @@ local function ApplyLanguage()
 end
 
 function FQJ.CreateUI()
-    local frame=CreateFrame("Frame","ForeverQuestJournalFrame",UIParent,"BackdropTemplate"); frame:SetSize(850,590); frame:SetPoint("CENTER",0,10); frame:SetFrameStrata(FQJ.MAIN_FRAME_STRATA or "DIALOG"); frame:SetFrameLevel(FQJ.MAIN_FRAME_LEVEL or 20)
+    local frame=CreateFrame("Frame","ForeverQuestAtlasFrame",UIParent,"BackdropTemplate"); frame:SetSize(850,590); frame:SetPoint("CENTER",0,10); frame:SetFrameStrata(FQJ.MAIN_FRAME_STRATA or "DIALOG"); frame:SetFrameLevel(FQJ.MAIN_FRAME_LEVEL or 20)
     frame:SetClampedToScreen(true); frame:SetMovable(true); frame:EnableMouse(true); frame:RegisterForDrag("LeftButton"); frame:SetScript("OnDragStart",frame.StartMoving); frame:SetScript("OnDragStop",frame.StopMovingOrSizing)
     frame:SetScript("OnMouseDown",function() if FQJ.BringToFront then FQJ.BringToFront() end end)
     frame:SetBackdrop({bgFile="Interface\\FrameGeneral\\UI-Background-Rock",edgeFile="Interface\\DialogFrame\\UI-DialogBox-Border",edgeSize=24,insets={left=6,right=6,top=6,bottom=6}}); frame:SetBackdropColor(0.045,0.042,0.037,0.99)
     local top=frame:CreateTexture(nil,"BACKGROUND"); top:SetColorTexture(0.14,0.10,0.055,0.96); top:SetPoint("TOPLEFT",12,-10); top:SetPoint("TOPRIGHT",-12,-10); top:SetHeight(34)
-    local title=Font(frame,16,{0.96,0.79,0.25},"CENTER"); title:SetPoint("TOP",0,-18); title:SetText("Forever Quest Journal")
+    local title=Font(frame,16,{0.96,0.79,0.25},"CENTER"); title:SetPoint("TOP",0,-18); title:SetText(FQJ.TITLE)
     local close=CreateFrame("Button",nil,frame,"UIPanelCloseButton"); close:SetPoint("TOPRIGHT",-3,-3)
     local searchBox=CreateFrame("EditBox",nil,frame,"BackdropTemplate"); searchBox:SetSize(265,26); searchBox:SetPoint("TOPLEFT",18,-14); searchBox:SetAutoFocus(false); searchBox:SetMaxLetters(40); searchBox:SetFont("Fonts\\FRIZQT__.TTF",12,""); searchBox:SetTextInsets(27,28,0,0); searchBox:SetTextColor(0.94,0.91,0.84)
     Backdrop(searchBox,"Interface\\Buttons\\WHITE8X8","Interface\\Tooltips\\UI-Tooltip-Border"); searchBox:SetBackdropColor(0.045,0.043,0.040,0.98); searchBox:SetBackdropBorderColor(0.34,0.31,0.27,1)

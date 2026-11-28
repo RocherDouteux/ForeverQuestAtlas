@@ -4,8 +4,7 @@ local button
 
 local function PositionButton()
     if not button or not Minimap then return end
-    ForeverQuestJournalCharacterDB = ForeverQuestJournalCharacterDB or {}
-    local angle = math.rad(ForeverQuestJournalCharacterDB.minimapAngle or 190)
+    local angle = math.rad(FQJ.DB.minimapAngle or 190)
     local radius = (math.max(Minimap:GetWidth() or 140, Minimap:GetHeight() or 140) * 0.5) + 8
     button:ClearAllPoints()
     button:SetPoint("CENTER", Minimap, "CENTER", math.cos(angle) * radius, math.sin(angle) * radius)
@@ -13,7 +12,7 @@ end
 
 local function CreateButton()
     if button or not Minimap then return end
-    button = CreateFrame("Button", "LibDBIcon10_ForeverQuestJournal", Minimap)
+    button = CreateFrame("Button", "LibDBIcon10_ForeverQuestAtlas", Minimap)
     button:SetSize(31, 31)
     button:SetFrameStrata("MEDIUM")
     button:SetFrameLevel((Minimap:GetFrameLevel() or 0) + 8)
@@ -45,7 +44,7 @@ local function CreateButton()
     end)
     button:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_LEFT")
-        GameTooltip:AddLine("Forever Quest Journal", 1, 0.82, 0.25)
+        GameTooltip:AddLine(FQJ.TITLE, 1, 0.82, 0.25)
         GameTooltip:AddLine("Left-click: Open journal", 1, 1, 1)
         GameTooltip:AddLine("Right-click: Return to zones", 0.8, 0.8, 0.8)
         GameTooltip:AddLine("Drag: Move this button", 0.8, 0.8, 0.8)
@@ -59,7 +58,7 @@ local function CreateButton()
             local cursorX, cursorY = GetCursorPosition()
             local scale = UIParent:GetEffectiveScale()
             cursorX, cursorY = cursorX / scale, cursorY / scale
-            ForeverQuestJournalCharacterDB.minimapAngle = math.deg(math.atan2(cursorY - centerY, cursorX - centerX))
+            FQJ.DB.minimapAngle = math.deg(math.atan2(cursorY - centerY, cursorX - centerX))
             PositionButton()
         end)
     end)

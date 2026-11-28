@@ -144,7 +144,7 @@ end
 
 local function EnsureMapToggle()
     if mapToggleButton or not WorldMapFrame then return mapToggleButton end
-    local button = CreateFrame("Button", "ForeverQuestJournalMapPinToggle", WorldMapFrame, "BackdropTemplate")
+    local button = CreateFrame("Button", "ForeverQuestAtlasMapPinToggle", WorldMapFrame, "BackdropTemplate")
     button:SetSize(32, 30)
     local mapViewport = WorldMapFrame.ScrollContainer or WorldMapFrame
     button:SetPoint("TOPRIGHT", mapViewport, "TOPRIGHT", -12, -12)
@@ -322,7 +322,7 @@ function FQJ.ShowQuestStartOnMap(quest, zone)
     end
 
     FQJ.ShowZoneQuestPins()
-    if FQJ.YieldToNewWindow then FQJ.YieldToNewWindow() end
+    FQJ.YieldToNewWindow(WorldMapFrame)
     if C_Map and C_Map.OpenWorldMap then
         C_Map.OpenWorldMap(uiMapID)
     elseif ToggleWorldMap then
@@ -339,10 +339,16 @@ mapPinDriver:SetScript("OnUpdate", function(self, elapsed)
     RefreshZoneQuestPins(false)
 end)
 
-local function InstallMapHooks()
-    if not WorldMapFrame or WorldMapFrame.FQJQuestPinsHooked then return end
-    WorldMapFrame.FQJQuestPinsHooked = true
-    WorldMapFrame:HookScript("OnShow", function() pinsDirty = true end)
+local function InstallMapHooks(driver)
+    if not WorldMapFrame then return end
+    driver:UnregisterEvent("ADDON_LOADED")
+    driver:UnregisterEvent("PLAYER_LOGIN")
+    if WorldMapFrame.ForeverQuestAtlasPinsHooked then return end
+    WorldMapFrame.ForeverQuestAtlasPinsHooked = true
+    WorldMapFrame:HookScript("OnShow", function(map)
+        pinsDirty = true
+        FQJ.YieldToNewWindow(map)
+    end)
     WorldMapFrame:HookScript("OnHide", function() HideQuestPins(); lastMapID = nil end)
     if type(WorldMapFrame.OnMapChanged) == "function" and type(hooksecurefunc) == "function" then
         pcall(hooksecurefunc, WorldMapFrame, "OnMapChanged", function() pinsDirty = true end)
@@ -351,5 +357,6 @@ end
 
 local mapHookFrame = CreateFrame("Frame")
 mapHookFrame:RegisterEvent("PLAYER_LOGIN")
+mapHookFrame:RegisterEvent("ADDON_LOADED")
 mapHookFrame:SetScript("OnEvent", InstallMapHooks)
-InstallMapHooks()
+InstallMapHooks(mapHookFrame)
