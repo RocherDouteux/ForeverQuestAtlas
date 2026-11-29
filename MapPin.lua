@@ -189,7 +189,7 @@ local function UpdateMapToggle(mapID)
 end
 
 local function QuestIsAvailable(quest)
-    if FQJ.GetQuestStatus(quest.id) ~= "unstarted" then return false end
+    if FQJ.GetQuestDisplayStatus(quest) ~= "unstarted" then return false end
     if not FQJ.ArePrerequisitesMet(quest) then return false end
     return UnitLevel("player") >= (quest.requiredLevel or 0)
 end

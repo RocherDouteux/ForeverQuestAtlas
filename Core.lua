@@ -3,7 +3,7 @@ _G.ForeverQuestAtlas_NS = FQJ
 
 FQJ.ADDON_NAME = ADDON_NAME
 FQJ.TITLE = "Forever Quest Atlas"
-FQJ.VERSION = "1.5.1"
+FQJ.VERSION = "1.5.2"
 FQJ.Zones = FQJ.Zones or {}
 FQJ.MEDIA = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\"
 FQJ.MAIN_FRAME_STRATA = "DIALOG"
@@ -51,6 +51,19 @@ function FQJ.GetQuestStatus(questID)
     if IsCompleted(questID) then return "completed" end
     if IsInLog(questID) then return "active" end
     return "unstarted"
+end
+
+function FQJ.GetQuestDisplayStatus(quest)
+    local status = FQJ.GetQuestStatus(quest.id)
+    if status == "unstarted" then
+        for _, target in ipairs(quest.breadcrumbTargets or {}) do
+            local targetStatus = FQJ.GetQuestStatus(target.id)
+            if targetStatus == "completed" or targetStatus == "active" then
+                return "skipped", target, targetStatus
+            end
+        end
+    end
+    return status
 end
 
 function FQJ.ArePrerequisitesMet(quest)

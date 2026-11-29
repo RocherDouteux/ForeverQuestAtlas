@@ -24,6 +24,8 @@ local TEXT = {
         search = "Search for Zones, Quests...", zoneGallery = "Return to zone gallery",
         searchTree = "Find a quest in this tree...", searchResults = "%d matches  ·  Enter to jump", searchNone = "No matching quests",
         unfinished = "Unfinished", completed = "Finished", status_unfinished = "UNFINISHED", status_active = "IN QUEST LOG", status_completed = "FINISHED",
+        status_skipped = "SKIPPED", skippedCount = "%d skipped", breadcrumb = "OPTIONAL LEAD-IN",
+        skippedActive = "You already accepted %s.", skippedComplete = "You already finished %s.",
         locked = "LOCKED", questLevel = "Quest level %d  -  Requires level %d", giver = "QUEST GIVER",
         starts = "Starts from", item = "Starts from item", unknown = "Quest start: Unknown",
         objective = "OBJECTIVE", prerequisites = "PREREQUISITES", none = "No known prerequisites",
@@ -45,6 +47,8 @@ local TEXT = {
         search = "Rechercher une zone ou une quête...", zoneGallery = "Retour à la galerie des zones",
         searchTree = "Chercher dans cet arbre...", searchResults = "%d résultats  ·  Entrée pour accéder", searchNone = "Aucune quête trouvée",
         unfinished = "Inachevées", completed = "Terminées", status_unfinished = "INACHEVÉE", status_active = "DANS LE JOURNAL", status_completed = "TERMINÉE",
+        status_skipped = "PASSÉE", skippedCount = "%d passées", breadcrumb = "INTRODUCTION FACULTATIVE",
+        skippedActive = "Vous avez déjà accepté « %s ».", skippedComplete = "Vous avez déjà terminé « %s ».",
         locked = "VERROUILLÉE", questLevel = "Niveau %d  -  Niveau requis %d", giver = "DONNEUR DE QUÊTE",
         starts = "Commence auprès de", item = "Objet de départ", unknown = "Départ de quête : inconnu",
         objective = "OBJECTIF", prerequisites = "PRÉREQUIS", none = "Aucun prérequis connu",
@@ -116,11 +120,11 @@ end
 local function ZoneName(zone) return Localized(zone, "name") end
 local function QuestName(quest) return Localized(quest, "name") end
 local function ZoneStats(zone)
-    local totals = { completed=0, active=0, unstarted=0, meanLevel=1, medianLevel=1, minLevel=1, maxLevel=1 }
+    local totals = { completed=0, active=0, unstarted=0, skipped=0, meanLevel=1, medianLevel=1, minLevel=1, maxLevel=1 }
     local levels,levelSum = {},0
     for _, quest in pairs(zone.quests) do
         if FQJ.IsQuestRelevant(quest) and not quest.special then
-            local status = FQJ.GetQuestStatus(quest.id); totals[status] = totals[status] + 1
+            local status = FQJ.GetQuestDisplayStatus(quest); totals[status] = totals[status] + 1
             local level = math.max(1, quest.level or quest.requiredLevel or 1)
             table.insert(levels,level); levelSum=levelSum+level
         end
@@ -140,7 +144,7 @@ local function SortedZones()
     for _,zone in pairs(FQJ.Zones) do
         if zone.key and zone.quests and next(zone.quests) then
             local stats=ZoneStats(zone)
-            if stats.completed+stats.active+stats.unstarted>0 then
+            if stats.completed+stats.active+stats.unstarted+stats.skipped>0 then
                 table.insert(result,zone); averages[zone]=stats.meanLevel
             end
         end
@@ -159,10 +163,11 @@ end
 local function ZoneLevelText(stats)
     return string.format(L("zoneLevel"),LevelNumber(stats.meanLevel),LevelNumber(stats.medianLevel))
 end
-local function StatusText(questID)
-    local rawStatus = FQJ.GetQuestStatus(questID)
-    local status = rawStatus == "completed" and "completed" or (rawStatus == "active" and "active" or "unfinished")
-    return status, L("status_" .. status), COLORS[status]
+local function StatusText(quest)
+    local status, target, targetStatus = FQJ.GetQuestDisplayStatus(quest)
+    if status == "unstarted" then status = "unfinished" end
+    local color = status == "skipped" and COLORS.completed or COLORS[status]
+    return status,L("status_"..status),color,target,targetStatus
 end
 local function SearchText() return FQJ.Frame and FQJ.Frame.searchBox and (FQJ.Frame.searchBox:GetText() or ""):lower() or "" end
 local function MatchesZone(zone, query)
@@ -225,8 +230,9 @@ function FQJ.RefreshHome()
             local header=AcquireHeader(continent); header.text:SetText(ContinentLabel(continent)); header:ClearAllPoints(); header:SetPoint("TOPLEFT",0,-y); header:Show(); y=y+43
             for index,zone in ipairs(group) do
                 local card=frame.zoneCards[zone.key]; if not card then card=CreateZoneCard(zone); frame.zoneCards[zone.key]=card end
-                local stats=ZoneStats(zone); local total=stats.completed+stats.active+stats.unstarted
-                card.title:SetText(ZoneName(zone)); card.progress:SetText(string.format(L("count"),stats.completed,total)); card.level:SetText(ZoneLevelText(stats)); card.range:SetText(string.format(L("range"),stats.minLevel,stats.maxLevel))
+                local stats=ZoneStats(zone); local resolved=stats.completed+stats.skipped
+                local total=resolved+stats.active+stats.unstarted
+                card.title:SetText(ZoneName(zone)); card.progress:SetText(string.format(L("count"),resolved,total)); card.level:SetText(ZoneLevelText(stats)); card.range:SetText(string.format(L("range"),stats.minLevel,stats.maxLevel))
                 card:ClearAllPoints(); card:SetPoint("TOPLEFT",((index-1)%2)*366,-(y+math.floor((index-1)/2)*138)); card:Show()
             end
             y=y+math.ceil(#group/2)*138+8
@@ -402,7 +408,8 @@ local function SelectQuest(questID)
     detail.renderedQuestID = questID
     detail:Show()
     detail.title:SetText(QuestName(quest)); detail.level:SetText(string.format(L("questLevel"),quest.level or 0,quest.requiredLevel or 0))
-    local rawStatus=FQJ.GetQuestStatus(questID); local _,label,color=StatusText(questID); detail.status:SetText(label); detail.status:SetTextColor(unpack(color)); detail.questIcon:SetTexture(rawStatus=="active" and ICONS.active or ICONS.giver)
+    local status,label,color,target,targetStatus = StatusText(quest)
+    detail.status:SetText(label); detail.status:SetTextColor(unpack(color)); detail.questIcon:SetTexture(status=="active" and ICONS.active or ICONS.giver)
     for _,old in ipairs(detail.lines) do old:Hide() end; wipe(detail.lines)
     local anchor, height = nil, 0
     local function AddBlock(item)
@@ -411,6 +418,10 @@ local function SelectQuest(questID)
     end
     local function block(label,value,icon)
         AddBlock(AddDetailBlock(detail.content,anchor,label,value,icon))
+    end
+    if target then
+        local reason = targetStatus == "completed" and "skippedComplete" or "skippedActive"
+        block(L("breadcrumb"),string.format(L(reason),QuestName(target)),ICONS.next)
     end
     if quest.start then
         local kind=quest.start.kind=="npc" and L("giver") or (quest.start.kind=="object" and L("starts") or L("item"))
@@ -471,7 +482,7 @@ local function SelectQuest(questID)
         table.insert(detail.lines,item)
         height = height + item:GetHeight() + 8
     end
-    detail.mapButton:SetEnabled(quest.start and quest.start.x and quest.start.y); detail.mapButton:SetAlpha(detail.mapButton:IsEnabled() and 1 or 0.45)
+    detail.mapButton:SetEnabled(status ~= "skipped" and quest.start and quest.start.x and quest.start.y); detail.mapButton:SetAlpha(detail.mapButton:IsEnabled() and 1 or 0.45)
     ResizeQuestDetail(detail,math.max(1,height-4),previousScroll)
     for _,button in ipairs(rows) do
         if button:IsShown() then PaintQuestNode(button) end
@@ -711,11 +722,11 @@ function FQJ.Refresh(focusID)
     if not frame or not frame.zoneContent:IsShown() then return end
     local zone, graph = ActiveZone(), FQJ.GetQuestTree()
     local chains, singles, included = {}, {}, {}
-    local totals = { completed=0, active=0, unstarted=0 }
+    local totals = { completed=0, active=0, unstarted=0, skipped=0 }
     for id in pairs(zone.quests) do
         local node = graph[id]
         if node then
-            local status = FQJ.GetQuestStatus(id)
+            local status = FQJ.GetQuestDisplayStatus(node.quest)
             totals[status] = totals[status] + 1
             local group = node.group
             if #group.nodes == 1 then
@@ -753,7 +764,7 @@ function FQJ.Refresh(focusID)
         button:ClearAllPoints()
         button:SetPoint("CENTER",canvas,"TOPLEFT",x,-top)
         button.name:SetText(QuestName(node.quest))
-        local status,label,color = StatusText(node.quest.id)
+        local status,label,color = StatusText(node.quest)
         local remote = node.zone ~= zone
         local locked = status == "unfinished" and node.zone and
             (not FQJ.ArePrerequisitesMet(node.quest) or UnitLevel("player") < (node.quest.requiredLevel or 0))
@@ -766,10 +777,13 @@ function FQJ.Refresh(focusID)
         elseif locked then art = NODE_ART.locked
         elseif #node.before == 0 and #node.after > 0 then art = NODE_ART.start end
         button.icon:SetTexture(art)
-        button.check:SetShown(status == "completed")
+        button.check:SetShown(status == "completed" or status == "skipped")
         local subtitle = locked and L("locked") or ""
         if remote then subtitle = place
         elseif #node.before == 0 and #node.after > 0 then subtitle = L("startStep") end
+        if status == "skipped" then
+            subtitle = remote and (place .. "  ·  " .. label) or label
+        end
         button.subtitle:SetText(subtitle)
         PaintQuestNode(button)
         button:Show()
@@ -824,7 +838,9 @@ function FQJ.Refresh(focusID)
     for i=headingIndex+1,#frame.treeHeadings do frame.treeHeadings[i]:Hide() end
     canvas:SetSize(math.max(1,width),math.max(1,y))
     frame.treePositions = positions
-    frame.progress:SetText(string.format(L("progress"),totals.completed,totals.active+totals.unstarted))
+    local progress = string.format(L("progress"),totals.completed,totals.active+totals.unstarted)
+    if totals.skipped > 0 then progress = progress .. "   -   " .. string.format(L("skippedCount"),totals.skipped) end
+    frame.progress:SetText(progress)
     if not positions[selectedQuestID] then selectedQuestID = firstLocal end
     if selectedQuestID and (focusID or frame.detail:IsShown()) then
         SelectQuest(selectedQuestID)

@@ -2,7 +2,7 @@
 ## Title: Forever Quest Atlas
 ## Notes: A clean zone-by-zone quest journal for WoW Forever.
 ## Author: Frederick
-## Version: 1.5.1
+## Version: 1.5.2
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## SavedVariablesPerCharacter: ForeverQuestAtlasCharacterDB
 ## AddonCompartmentFunc: ForeverQuestAtlas_OnAddonCompartmentClick

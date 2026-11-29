@@ -84,6 +84,7 @@ FQJ.Zones.zone_14 = {
             objective = "Speak with Gornek. You recall Kaltunk marking your map with his location and mentioning that Gornek resided in the Den, a building to the west.", objective_fr = "Parler à Gornek. Souvenez-vous que Kaltunk vous a indiqué où il se trouvait sur votre carte et vous a dit que Gornek résidait dans l'Antre, un bâtiment vers l'ouest.",
             start = { kind = "npc", id = 10176, name = "Kaltunk", name_fr = "Kaltunk", areaID = 14, uiMapID = 1411, x = 43.29, y = 68.53 },
             nextQuest = { id = 788, name = "Cutting Teeth", name_fr = "La dent tranchante" },
+            breadcrumbTargets = { { id = 788, name = "Cutting Teeth", name_fr = "La dent tranchante" } },
         },
         [788] = {
             id = 788, name = "Cutting Teeth", name_fr = "La dent tranchante", level = 2, requiredLevel = 1, raceMask = 8589934770,
@@ -150,6 +151,7 @@ FQJ.Zones.zone_14 = {
             objective = "Speak to Tai'jin in Durotar.", objective_fr = "Parler à Tai'jin en Durotar.",
             start = { kind = "npc", id = 3707, name = "Ken'jai", name_fr = "Ken'jai", areaID = 14, uiMapID = 1411, x = 42.36, y = 68.81 },
             nextQuest = { id = 5648, name = "Garments of Spirituality", name_fr = "Vêtements de la spiritualité" },
+            breadcrumbTargets = { { id = 5648, name = "Garments of Spirituality", name_fr = "Vêtements de la spiritualité" } },
         },
         [5441] = {
             id = 5441, name = "Lazy Peons", name_fr = "Les péons paresseux", level = 4, requiredLevel = 3, raceMask = 8589934770,
@@ -305,6 +307,7 @@ FQJ.Zones.zone_14 = {
             objective = "Find Kranal Fiss in the Barrens.", objective_fr = "Trouver Kranal Fiss dans les Tarides.",
             start = { kind = "npc", id = 3173, name = "Swart", name_fr = "Swart", areaID = 14, uiMapID = 1411, x = 54.42, y = 42.59 },
             nextQuest = { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" },
+            breadcrumbTargets = { { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" } },
         },
         [837] = {
             id = 837, name = "Encroachment", name_fr = "Empiètement", level = 10, requiredLevel = 6, raceMask = 8589934770,
@@ -316,6 +319,7 @@ FQJ.Zones.zone_14 = {
             objective = "Speak with Gan'rul Bloodeye in Orgrimmar.", objective_fr = "Parler à Gan'rul Bloodeye à Orgrimmar.",
             start = { kind = "npc", id = 3294, name = "Ophek", name_fr = "Ophek", areaID = 14, uiMapID = 1411, x = 54.37, y = 41.29 },
             nextQuest = { id = 1501, name = "Creature of the Void", name_fr = "La créature du Vide" },
+            breadcrumbTargets = { { id = 1501, name = "Creature of the Void", name_fr = "La créature du Vide" } },
         },
         [5655] = {
             id = 5655, name = "Hex of Weakness", name_fr = "Le maléfice de faiblesse", level = 10, requiredLevel = 10, raceMask = 128, classMask = 16,
@@ -359,18 +363,21 @@ FQJ.Zones.zone_14 = {
             objective = "Speak with Yaw Sharpmane in Bloodhoof Village.", objective_fr = "Parler à Yaw Sharpmane, au village Bloodhoof.",
             start = { kind = "npc", id = 3171, name = "Thotar", name_fr = "Thotar", areaID = 14, uiMapID = 1411, x = 51.85, y = 43.49 },
             nextQuest = { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [6068] = {
             id = 6068, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 130, classMask = 4,
             objective = "Speak with Thotar at Razor Hill.", objective_fr = "Parler à Thotar, à Tranchecolline.",
             start = { kind = "npc", id = 3154, name = "Jen'shan", name_fr = "Jen'shan", areaID = 14, uiMapID = 1411, x = 42.84, y = 69.33 },
             nextQuest = { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [1859] = {
             id = 1859, name = "Therzok", name_fr = "Therzok", level = 10, requiredLevel = 10, raceMask = 2, classMask = 8,
             objective = "Speak with Therzok in the Cleft of Shadow in Orgrimmar.", objective_fr = "Aller voir Therzok dans la Faille de l'ombre à Orgrimmar.",
             start = { kind = "npc", id = 3170, name = "Kaplak", name_fr = "Kaplak", areaID = 14, uiMapID = 1411, x = 51.98, y = 43.69 },
             nextQuest = { id = 1963, name = "The Shattered Hand", name_fr = "La Main brisée" },
+            breadcrumbTargets = { { id = 1963, name = "The Shattered Hand", name_fr = "La Main brisée" } },
         },
         [5660] = {
             id = 5660, name = "Touch of Weakness", name_fr = "Toucher de faiblesse", level = 10, requiredLevel = 10, raceMask = 16, classMask = 16,
@@ -506,6 +513,7 @@ FQJ.Zones.zone_14 = {
             objective = "Find Islen Waterseer in the Barrens.", objective_fr = "Trouver Islen Waterseer dans les Tarides.",
             start = { kind = "npc", id = 3173, name = "Swart", name_fr = "Swart", areaID = 14, uiMapID = 1411, x = 54.42, y = 42.59 },
             nextQuest = { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" },
+            breadcrumbTargets = { { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" } },
         },
         [1843] = {
             id = 1843, name = "Brutal Gauntlets", name_fr = "Gantelets de brutalité", level = 30, requiredLevel = 20, raceMask = 8589934770, classMask = 1,
@@ -577,6 +585,7 @@ FQJ.Zones.zone_215 = {
             objective = "Chief Hawkwind wants you to search for his mother near the water well to the southeast of Camp Narache.", objective_fr = "Partir chercher la mère du Chef Hawkwind, près du puits, au sud-est de Camp Narache.",
             start = { kind = "npc", id = 2981, name = "Chief Hawkwind", name_fr = "Chef Hawkwind", areaID = 215, uiMapID = 1412, x = 43.89, y = 76.66 },
             nextQuest = { id = 753, name = "A Humble Task", name_fr = "Une humble contribution" },
+            breadcrumbTargets = { { id = 753, name = "A Humble Task", name_fr = "Une humble contribution" } },
         },
         [747] = {
             id = 747, name = "The Hunt Begins", name_fr = "La chasse commence", level = 2, requiredLevel = 1, raceMask = 8589934770,
@@ -662,6 +671,7 @@ FQJ.Zones.zone_215 = {
             objective = "Take the Totem of Hawkwind to Baine Bloodhoof in Bloodhoof Village. Follow the road out of Camp Narache.", objective_fr = "Apporter le Totem de Hawkwind à Baine Bloodhoof au village Bloodhoof. Suivre la route hors du camp Narache.",
             start = { kind = "npc", id = 2981, name = "Chief Hawkwind", name_fr = "Chef Hawkwind", areaID = 215, uiMapID = 1412, x = 43.89, y = 76.66 },
             prerequisitesAny = { { id = 757, name = "Rite of Strength", name_fr = "Le Rite de force" } },
+            breadcrumbTargets = { { id = 767, name = "Rite of Vision", name_fr = "Le Rite de vision" } },
         },
         [767] = {
             id = 767, name = "Rite of Vision", name_fr = "Le Rite de vision", level = 6, requiredLevel = 3, raceMask = 8589934770,
@@ -753,18 +763,21 @@ FQJ.Zones.zone_215 = {
             objective = "Find Kranal Fiss in the Barrens.", objective_fr = "Trouver Kranal Fiss dans les Tarides.",
             start = { kind = "npc", id = 3066, name = "Narm Skychaser", name_fr = "Narm Skychaser", areaID = 215, uiMapID = 1412, x = 47.4, y = 62.54 },
             nextQuest = { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" },
+            breadcrumbTargets = { { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" } },
         },
         [5926] = {
             id = 5926, name = "Heeding the Call", name_fr = "Écouter l'appel", level = 10, requiredLevel = 10, raceMask = 32, classMask = 1024,
             objective = "Speak with Turak Runetotem on the Elder Rise of Thunder Bluff.", objective_fr = "Parler à Turak Runetotem, sur la Cime des Anciens de Thunder Bluff.",
             start = { kind = "npc", id = 3064, name = "Gennia Runetotem", name_fr = "Gennia Runetotem", areaID = 215, uiMapID = 1412, x = 47.48, y = 62.95 },
             nextQuest = { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [5927] = {
             id = 5927, name = "Heeding the Call", name_fr = "Écouter l'appel", level = 10, requiredLevel = 10, raceMask = 32, classMask = 1024,
             objective = "Speak with Turak Runetotem on the Elder Rise of Thunder Bluff.", objective_fr = "Parler à Turak Runetotem, sur la Cime des Anciens de Thunder Bluff.",
             start = { kind = "npc", id = 3060, name = "Gart Mistrunner", name_fr = "Gart Mistrunner", areaID = 215, uiMapID = 1412, x = 44.65, y = 76.55 },
             nextQuest = { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [5654] = {
             id = 5654, name = "Hex of Weakness", name_fr = "Le maléfice de faiblesse", level = 10, requiredLevel = 10, raceMask = 128, classMask = 16,
@@ -810,6 +823,7 @@ FQJ.Zones.zone_215 = {
             objective = "Speak with Yaw Sharpmane in Bloodhoof Village.", objective_fr = "Parler à Yaw Sharpmane, au village Bloodhoof.",
             start = { kind = "npc", id = 3061, name = "Lanka Farshot", name_fr = "Lanka Farshot", areaID = 215, uiMapID = 1412, x = 43.96, y = 76.35 },
             nextQuest = { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [861] = {
             id = 861, name = "The Hunter's Way", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 8589934770,
@@ -833,6 +847,7 @@ FQJ.Zones.zone_215 = {
             objective = "Speak with Uzzek at Far Watch Post.", objective_fr = "Parler à Uzzek au Poste de garde extérieur.",
             start = { kind = "npc", id = 3063, name = "Krang Stonehoof", name_fr = "Krang Stonehoof", areaID = 215, uiMapID = 1412, x = 48.35, y = 63.74 },
             nextQuest = { id = 1498, name = "Path of Defense", name_fr = "La voie de la défense" },
+            breadcrumbTargets = { { id = 1498, name = "Path of Defense", name_fr = "La voie de la défense" } },
         },
         [760] = {
             id = 760, name = "Wildmane Cleansing", name_fr = "Purification de Wildmane", level = 10, requiredLevel = 4, raceMask = 32, special = true,
@@ -877,6 +892,7 @@ FQJ.Zones.zone_215 = {
             objective = "Find Islen Waterseer in the Barrens.", objective_fr = "Trouver Islen Waterseer dans les Tarides.",
             start = { kind = "npc", id = 3066, name = "Narm Skychaser", name_fr = "Narm Skychaser", areaID = 215, uiMapID = 1412, x = 47.4, y = 62.54 },
             nextQuest = { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" },
+            breadcrumbTargets = { { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" } },
         },
         [8673] = {
             id = 8673, name = "Bloodhoof the Elder", name_fr = "L'Ancien Bloodhoof", level = 60, requiredLevel = 1,
@@ -953,6 +969,7 @@ FQJ.Zones.zone_17 = {
             start = { kind = "npc", id = 3441, name = "Melor Stonehoof", name_fr = "Melor Stonehoof", areaID = 1638, uiMapID = 1456, x = 61.54, y = 80.92 },
             prerequisitesAny = { { id = 861, name = "The Hunter's Way", name_fr = "La voie du chasseur" } },
             nextQuest = { id = 844, name = "Plainstrider Menace", name_fr = "La menace des trotteurs des plaines" },
+            breadcrumbTargets = { { id = 844, name = "Plainstrider Menace", name_fr = "La menace des trotteurs des plaines" } },
         },
         [6363] = {
             id = 6363, name = "Tal the Wind Rider Master", name_fr = "Tal le Maître des Cavaliers célestes", level = 10, requiredLevel = 10, raceMask = 32,
@@ -966,6 +983,7 @@ FQJ.Zones.zone_17 = {
             objective = "Speak with Tonga Runetotem at the Crossroads.", objective_fr = "Parler à Tonga Runetotem à la Croisée.",
             start = { kind = "npc", id = 5769, name = "Arch Druid Hamuul Runetotem", name_fr = "Archidruide Hamuul Runetotem", areaID = 1638, uiMapID = 1456, x = 78.62, y = 28.56 },
             nextQuest = { id = 870, name = "The Forgotten Pools", name_fr = "Les Bassins oubliés" },
+            breadcrumbTargets = { { id = 870, name = "The Forgotten Pools", name_fr = "Les Bassins oubliés" } },
         },
         [1502] = {
             id = 1502, name = "Thun'grim Firegaze", name_fr = "Thun'grim Firegaze", level = 10, requiredLevel = 10, raceMask = 8589934770, classMask = 1,
@@ -1322,6 +1340,7 @@ FQJ.Zones.zone_17 = {
             objective = "Report to Kadrak at the watch tower in northern Barrens.", objective_fr = "Faire un rapport à Kadrak, dans la tour de guet, dans le nord des Tarides.",
             start = { kind = "npc", id = 3429, name = "Thork", name_fr = "Thork", areaID = 17, uiMapID = 1413, x = 51.5, y = 30.87 },
             nextQuest = { id = 6543, name = "The Warsong Reports", name_fr = "Les rapports Warsong" },
+            breadcrumbTargets = { { id = 6543, name = "The Warsong Reports", name_fr = "Les rapports Warsong" } },
         },
         [3924] = {
             id = 3924, name = "Samophlange Manual", name_fr = "Manuel du Samophlange", level = 19, requiredLevel = 10, raceMask = 8589934770,
@@ -1438,6 +1457,7 @@ FQJ.Zones.zone_17 = {
             start = { kind = "npc", id = 6394, name = "Ruga Ragetotem", name_fr = "Ruga Ragetotem", areaID = 17, uiMapID = 1413, x = 44.67, y = 59.42 },
             prerequisitesAny = { { id = 1824, name = "Trial at the Field of Giants", name_fr = "L'épreuve du Champ des géants" } },
             nextQuest = { id = 1838, name = "Brutal Armor", name_fr = "Armure de brutalité" },
+            breadcrumbTargets = { { id = 1838, name = "Brutal Armor", name_fr = "Armure de brutalité" } },
         },
         [889] = {
             id = 889, name = "Spirit of the Wind", name_fr = "L'esprit du vent", level = 20, requiredLevel = 14, raceMask = 8589934770, special = true,
@@ -1495,6 +1515,7 @@ FQJ.Zones.zone_17 = {
             objective = "Speak with Ziz Fizziks in Windshear Crag.", objective_fr = "Parler à Ziz Fizziks dans la Combe des Cisailles.",
             start = { kind = "npc", id = 3442, name = "Sputtervalve", name_fr = "Sputtervalve", areaID = 17, uiMapID = 1413, x = 62.98, y = 37.22 },
             nextQuest = { id = 1093, name = "Super Reaper 6000", name_fr = "Super-Découpeur 6000" },
+            breadcrumbTargets = { { id = 1093, name = "Super Reaper 6000", name_fr = "Super-Découpeur 6000" } },
         },
         [1530] = {
             id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau", level = 22, requiredLevel = 20, raceMask = 8589934770, classMask = 64,
@@ -1709,6 +1730,7 @@ FQJ.Zones.zone_17 = {
             start = { kind = "npc", id = 5878, name = "Thun'grim Firegaze", name_fr = "Thun'grim Firegaze", areaID = 17, uiMapID = 1413, x = 57.23, y = 30.34 },
             prerequisitesAny = { { id = 1838, name = "Brutal Armor", name_fr = "Armure de brutalité" } },
             nextQuest = { id = 1844, name = "Chimaeric Horn", name_fr = "La corne de chimère" },
+            breadcrumbTargets = { { id = 1844, name = "Chimaeric Horn", name_fr = "La corne de chimère" } },
         },
         [1719] = {
             id = 1719, name = "The Affray", name_fr = "La Dispute", level = 30, requiredLevel = 30, classMask = 1, special = true,
@@ -1754,6 +1776,7 @@ FQJ.Zones.zone_17 = {
             start = { kind = "npc", id = 5878, name = "Thun'grim Firegaze", name_fr = "Thun'grim Firegaze", areaID = 17, uiMapID = 1413, x = 57.23, y = 30.34 },
             prerequisitesAny = { { id = 1838, name = "Brutal Armor", name_fr = "Armure de brutalité" } },
             nextQuest = { id = 1842, name = "Satyr Hooves", name_fr = "Les sabots de satyre" },
+            breadcrumbTargets = { { id = 1842, name = "Satyr Hooves", name_fr = "Les sabots de satyre" } },
         },
         [1841] = {
             id = 1841, name = "Velora Nitely and the Brutal Legguards", name_fr = "Velora Nitely et les Jambières de brutalité", level = 30, requiredLevel = 20, raceMask = 8589934770, classMask = 1,
@@ -1761,6 +1784,7 @@ FQJ.Zones.zone_17 = {
             start = { kind = "npc", id = 5878, name = "Thun'grim Firegaze", name_fr = "Thun'grim Firegaze", areaID = 17, uiMapID = 1413, x = 57.23, y = 30.34 },
             prerequisitesAny = { { id = 1838, name = "Brutal Armor", name_fr = "Armure de brutalité" } },
             nextQuest = { id = 1846, name = "Dragonmaw Shinbones", name_fr = "Les tibias de Dragonmaw" },
+            breadcrumbTargets = { { id = 1846, name = "Dragonmaw Shinbones", name_fr = "Les tibias de Dragonmaw" } },
         },
         [1796] = {
             id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée", level = 31, requiredLevel = 31, classMask = 256,
@@ -2940,6 +2964,7 @@ FQJ.Zones.zone_4 = {
             objective = "Speak with Ragnar Thunderbrew.", objective_fr = "Parler à Ragnar Thunderbrew.",
             start = { kind = "npc", id = 9540, name = "Enohar Thunderbrew", name_fr = "Enohar Thunderbrew", areaID = 4, uiMapID = 1419, x = 63.63, y = 20.63 },
             nextQuest = { id = 4126, name = "Hurley Blackbreath", name_fr = "Hurley Blackbreath" },
+            breadcrumbTargets = { { id = 4126, name = "Hurley Blackbreath", name_fr = "Hurley Blackbreath" } },
         },
         [2521] = {
             id = 2521, name = "To Serve Kum'isha", name_fr = "Au service de Kum'isha", level = 55, requiredLevel = 45,
@@ -3068,6 +3093,7 @@ FQJ.Zones.zone_85 = {
             objective = "Speak with Shadow Priest Sarvis.", objective_fr = "Parler au prêtre des ombres Sarvis.",
             start = { kind = "npc", id = 1568, name = "Undertaker Mordo", name_fr = "Fossoyeur Mordo", areaID = 85, uiMapID = 1420, x = 30.22, y = 71.65 },
             nextQuest = { id = 364, name = "The Mindless Ones", name_fr = "Les Déchus" },
+            breadcrumbTargets = { { id = 364, name = "The Mindless Ones", name_fr = "Les Déchus" } },
         },
         [3095] = {
             id = 3095, name = "Simple Scroll", name_fr = "Parchemin simple", level = 1, requiredLevel = 1, raceMask = 16, classMask = 1,
@@ -3125,6 +3151,7 @@ FQJ.Zones.zone_85 = {
             objective = "Speak to Dark Cleric Beryl in Tirisfal Glades.", objective_fr = "Parler au sombre clerc Beryl dans les Clairières de Tirisfal.",
             start = { kind = "npc", id = 2123, name = "Dark Cleric Duesten", name_fr = "Sombre clerc Duesten", areaID = 85, uiMapID = 1420, x = 31.11, y = 66.03 },
             nextQuest = { id = 5650, name = "Garments of Darkness", name_fr = "Vêtements des ténèbres" },
+            breadcrumbTargets = { { id = 5650, name = "Garments of Darkness", name_fr = "Vêtements des ténèbres" } },
         },
         [380] = {
             id = 380, name = "Night Web's Hollow", name_fr = "Les grottes des Tisse-nuit", level = 4, requiredLevel = 2, raceMask = 8589934770,
@@ -3312,18 +3339,21 @@ FQJ.Zones.zone_85 = {
             objective = "Speak with Carendin Halgar in the Undercity.", objective_fr = "Parler à Carendin Halgar à Undercity.",
             start = { kind = "npc", id = 5724, name = "Ageron Kargal", name_fr = "Ageron Kargal", areaID = 85, uiMapID = 1420, x = 61.62, y = 52.68 },
             nextQuest = { id = 1473, name = "Creature of the Void", name_fr = "La créature du Vide" },
+            breadcrumbTargets = { { id = 1473, name = "Creature of the Void", name_fr = "La créature du Vide" } },
         },
         [1885] = {
             id = 1885, name = "Mennet Carkad", name_fr = "Mennet Carkad", level = 10, requiredLevel = 10, raceMask = 16, classMask = 8,
             objective = "Speak with Mennet Carkad in the Rogues' Quarter of the Undercity.", objective_fr = "Aller voir Mennet Carkad dans le Quartier des voleurs d'Undercity.",
             start = { kind = "npc", id = 2130, name = "Marion Call", name_fr = "Marion Call", areaID = 85, uiMapID = 1420, x = 61.75, y = 52 },
             nextQuest = { id = 1886, name = "The Deathstalkers", name_fr = "Les Traqueurs noirs" },
+            breadcrumbTargets = { { id = 1886, name = "The Deathstalkers", name_fr = "Les Traqueurs noirs" } },
         },
         [1881] = {
             id = 1881, name = "Speak with Anastasia", name_fr = "Parler à Anastasia", level = 10, requiredLevel = 10, raceMask = 144, classMask = 128,
             objective = "Speak with Anastasia Hartwell.", objective_fr = "Aller voir Anastasia Hartwell.",
             start = { kind = "npc", id = 2128, name = "Cain Firesong", name_fr = "Cain Firesong", areaID = 85, uiMapID = 1420, x = 61.97, y = 52.47 },
             nextQuest = { id = 1882, name = "The Balnir Farmstead", name_fr = "La ferme des Balnir" },
+            breadcrumbTargets = { { id = 1882, name = "The Balnir Farmstead", name_fr = "La ferme des Balnir" } },
         },
         [1820] = {
             id = 1820, name = "Speak with Coleman", name_fr = "Parler à Coleman", level = 10, requiredLevel = 10, raceMask = 8589934770, classMask = 1,
@@ -3331,12 +3361,14 @@ FQJ.Zones.zone_85 = {
             start = { kind = "npc", id = 1496, name = "Deathguard Dillinger", name_fr = "Garde noir Dillinger", areaID = 85, uiMapID = 1420, x = 58.2, y = 51.45 },
             prerequisitesAny = { { id = 1819, name = "Ulag the Cleaver", name_fr = "Ulag le Fendeur" } },
             nextQuest = { id = 1821, name = "Agamand Heirlooms", name_fr = "L'héritage des Agamand" },
+            breadcrumbTargets = { { id = 1821, name = "Agamand Heirlooms", name_fr = "L'héritage des Agamand" } },
         },
         [1818] = {
             id = 1818, name = "Speak with Dillinger", name_fr = "Parler à Dillinger", level = 10, requiredLevel = 10, raceMask = 8589934770, classMask = 1,
             objective = "Speak with Deathguard Dillinger in Brill.", objective_fr = "Parler au Garde noir Dillinger à Brill.",
             start = { kind = "npc", id = 2131, name = "Austil de Mon", name_fr = "Austil de Mon", areaID = 85, uiMapID = 1420, x = 61.85, y = 52.54 },
             nextQuest = { id = 1819, name = "Ulag the Cleaver", name_fr = "Ulag le Fendeur" },
+            breadcrumbTargets = { { id = 1819, name = "Ulag the Cleaver", name_fr = "Ulag le Fendeur" } },
         },
         [355] = {
             id = 355, name = "Speak with Sevren", name_fr = "Parler à Sevren", level = 10, requiredLevel = 7, raceMask = 8589934770,
@@ -3569,6 +3601,7 @@ FQJ.Zones.zone_130 = {
             objective = "Find the Deathstalkers Quinn and Rane Yorick.", objective_fr = "Trouver les Traqueurs noirs Quinn et Rane Yorick.",
             start = { kind = "npc", id = 1952, name = "High Executor Hadrec", name_fr = "Grand exécuteur Hadrec", areaID = 130, uiMapID = 1421, x = 43.42, y = 40.86 },
             nextQuest = { id = 429, name = "Wild Hearts", name_fr = "Cœurs sauvages" },
+            breadcrumbTargets = { { id = 429, name = "Wild Hearts", name_fr = "Cœurs sauvages" } },
         },
         [3221] = {
             id = 3221, name = "Speak with Renferrel", name_fr = "Parler à Renferrel", level = 12, requiredLevel = 10, raceMask = 8589934770,
@@ -3815,18 +3848,21 @@ FQJ.Zones.zone_28 = {
             objective = "Seek out High Executor Derrington. His base camp is located at the Bulwark, east of Tirisfal Glade and the Undercity.", objective_fr = "Partir à la recherche du Grand exécuteur Derrington. Son camp de base se trouve à la Barricade, à l’est des Clairières de Tirisfal et d’Undercity.",
             start = { kind = "npc", id = 10880, name = "Warcaller Gorlach", name_fr = "Gorlach le Hurleguerre", areaID = 1637, uiMapID = 1454, x = 37.56, y = 75.36 },
             nextQuest = { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" },
+            breadcrumbTargets = { { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" } },
         },
         [5094] = {
             id = 5094, name = "A Call to Arms: The Plaguelands!", name_fr = "Un appel aux armes : les Maleterres", level = 50, requiredLevel = 50, raceMask = 8589934770,
             objective = "Seek out High Executor Derrington. His base camp is located at the Bulwark, east of Tirisfal Glade and the Undercity.", objective_fr = "Partir à la recherche du Grand exécuteur Derrington. Son camp de base se trouve à la Barricade, à l’est des Clairières de Tirisfal et d’Undercity.",
             start = { kind = "npc", id = 10879, name = "Harbinger Balthazad", name_fr = "Messager Balthazad", areaID = 1497, uiMapID = 1458, x = 63.9, y = 44.08 },
             nextQuest = { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" },
+            breadcrumbTargets = { { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" } },
         },
         [5095] = {
             id = 5095, name = "A Call to Arms: The Plaguelands!", name_fr = "Un appel aux armes : les Maleterres", level = 50, requiredLevel = 50, raceMask = 8589934770,
             objective = "Seek out High Executor Derrington. His base camp is located at the Bulwark, east of Tirisfal Glades and the Undercity.", objective_fr = "Partir à la recherche du Grand exécuteur Derrington. Son camp de base se trouve à la Barricade, à l’est des Clairières de Tirisfal et d’Undercity.",
             start = { kind = "npc", id = 10881, name = "Bluff Runner Windstrider", name_fr = "Messager de Thunder Bluff Windstrider", areaID = 1638, uiMapID = 1456, x = 44.33, y = 58.76 },
             nextQuest = { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" },
+            breadcrumbTargets = { { id = 5096, name = "Scarlet Diversions", name_fr = "Diversions écarlates" } },
         },
         [5021] = {
             id = 5021, name = "Better Late Than Never", name_fr = "Mieux vaut tard que jamais", level = 52, requiredLevel = 50,
@@ -4542,6 +4578,7 @@ FQJ.Zones.zone_139 = {
             objective = "Find Pamela Redpath.", objective_fr = "Retrouver Pamela Redpath.",
             start = { kind = "npc", id = 10927, name = "Marlene Redpath", name_fr = "Marlene Redpath", areaID = 28, uiMapID = 1422, x = 49.17, y = 78.57 },
             nextQuest = { id = 5149, name = "Pamela's Doll", name_fr = "Poupée de Pamela" },
+            breadcrumbTargets = { { id = 5149, name = "Pamela's Doll", name_fr = "Poupée de Pamela" } },
         },
         [5510] = {
             id = 5510, name = "Minion's Scourgestones", name_fr = "Pierres du Fléau des serviteurs", level = 55, requiredLevel = 50, special = true,
@@ -4559,6 +4596,7 @@ FQJ.Zones.zone_139 = {
             objective = "Find Pamela Redpath in Darrowshire.", objective_fr = "Trouver Pamela Redpath dans le Darrowshire.",
             start = { kind = "npc", id = 11629, name = "Jessica Redpath", name_fr = "Jessica Redpath", areaID = 618, uiMapID = 1452, x = 61.28, y = 38.98 },
             nextQuest = { id = 5149, name = "Pamela's Doll", name_fr = "Poupée de Pamela" },
+            breadcrumbTargets = { { id = 5149, name = "Pamela's Doll", name_fr = "Poupée de Pamela" } },
         },
         [6021] = {
             id = 6021, name = "Zaeldarr the Outcast", name_fr = "Zaeldarr le Banni", level = 55, requiredLevel = 50,
@@ -4630,6 +4668,7 @@ FQJ.Zones.zone_139 = {
             start = { kind = "npc", id = 10926, name = "Pamela Redpath", name_fr = "Pamela Redpath", areaID = 139, uiMapID = 1423, x = 31.15, y = 77.98 },
             prerequisitesAny = { { id = 5149, name = "Pamela's Doll", name_fr = "Poupée de Pamela" } },
             nextQuest = { id = 5211, name = "Defenders of Darrowshire", name_fr = "Défenseurs de Darrowshire" },
+            breadcrumbTargets = { { id = 5211, name = "Defenders of Darrowshire", name_fr = "Défenseurs de Darrowshire" } },
         },
         [5247] = {
             id = 5247, name = "Fragments of the Past", name_fr = "Fragments du passé", level = 57, requiredLevel = 53, raceMask = 4294967373,
@@ -6165,6 +6204,7 @@ FQJ.Zones.zone_267 = {
             objective = "Kill 8 Boulderfist Ogres and 10 Boulderfist Enforcers, then find Drum Fel in the Hammerfall outpost in Arathi Highlands.", objective_fr = "Tuer 8 Ogres Rochepoings et 10 Massacreurs Rochepoings, puis retrouver Drum Fel à l'avant-poste du Trépas-d'Ogrim sur les hautes-terres d'Arathi.",
             start = { kind = "npc", id = 2770, name = "Tallow", name_fr = "Tallow", areaID = 267, uiMapID = 1424, x = 61.87, y = 19.57 },
             nextQuest = { id = 677, name = "Call to Arms", name_fr = "L'appel du combat" },
+            breadcrumbTargets = { { id = 677, name = "Call to Arms", name_fr = "L'appel du combat" } },
         },
         [552] = {
             id = 552, name = "Helcular's Revenge", name_fr = "La vengeance d'Helcular", level = 33, requiredLevel = 29, raceMask = 8589934770,
@@ -6789,6 +6829,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak to Maxan Anvol in Dun Morogh.", objective_fr = "Parler à Maxan Anvol à Dun Morogh.",
             start = { kind = "npc", id = 837, name = "Branstock Khalder", name_fr = "Branstock Khalder", areaID = 1, uiMapID = 1426, x = 28.6, y = 66.39 },
             nextQuest = { id = 5625, name = "Garments of the Light", name_fr = "Vêtements de la Lumière" },
+            breadcrumbTargets = { { id = 5625, name = "Garments of the Light", name_fr = "Vêtements de la Lumière" } },
         },
         [182] = {
             id = 182, name = "The Troll Cave", name_fr = "La caverne des trolls", level = 4, requiredLevel = 1, raceMask = 4294967373,
@@ -6935,6 +6976,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak with Muren Stormpike.", objective_fr = "Parler à Muren Stormpike.",
             start = { kind = "npc", id = 1229, name = "Granis Swiftaxe", name_fr = "Granis Swiftaxe", areaID = 1, uiMapID = 1426, x = 47.36, y = 52.65 },
             nextQuest = { id = 1678, name = "Vejrek", name_fr = "Vejrek" },
+            breadcrumbTargets = { { id = 1678, name = "Vejrek", name_fr = "Vejrek" } },
         },
         [2239] = {
             id = 2239, name = "Onin's Report", name_fr = "Rapport d'Onin", level = 10, requiredLevel = 10, raceMask = 4294967373, classMask = 8,
@@ -6955,6 +6997,7 @@ FQJ.Zones.zone_1 = {
             start = { kind = "npc", id = 1378, name = "Pilot Bellowfiz", name_fr = "Pilote Bellowfiz", areaID = 1, uiMapID = 1426, x = 49.43, y = 48.41 },
             prerequisitesAny = { { id = 315, name = "The Perfect Stout", name_fr = "La bière parfaite" } },
             nextQuest = { id = 413, name = "Shimmer Stout", name_fr = "La bière Shimmer" },
+            breadcrumbTargets = { { id = 413, name = "Shimmer Stout", name_fr = "La bière Shimmer" } },
             rewards = { { id = 3087, name = "Mug of Shimmer Stout", name_fr = "Chope de Shimmer Stout" } },
         },
         [5630] = {
@@ -6981,6 +7024,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak with Bink in Ironforge.", objective_fr = "Parler à Bink à Ironforge.",
             start = { kind = "npc", id = 1228, name = "Magis Sparkmantle", name_fr = "Magis Sparkmantle", areaID = 1, uiMapID = 1426, x = 47.5, y = 52.08 },
             nextQuest = { id = 1880, name = "Mage-tastic Gizmonitor", name_fr = "Le Bidulotron de youplala" },
+            breadcrumbTargets = { { id = 1880, name = "Mage-tastic Gizmonitor", name_fr = "Le Bidulotron de youplala" } },
         },
         [414] = {
             id = 414, name = "Stout to Kadrell", name_fr = "Bière à Kadrell", level = 10, requiredLevel = 8, raceMask = 4294967373,
@@ -7013,6 +7057,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak with Grif Wildheart in Kharanos.", objective_fr = "Parler à Grif Wildheart, à Kharanos.",
             start = { kind = "npc", id = 895, name = "Thorgas Grimson", name_fr = "Thorgas Grimson", areaID = 1, uiMapID = 1426, x = 29.18, y = 67.45 },
             nextQuest = { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [419] = {
             id = 419, name = "The Lost Pilot", name_fr = "Le pilote perdu", level = 10, requiredLevel = 8, raceMask = 4294967373,
@@ -7056,6 +7101,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak to Tiza Battleforge in Ironforge.", objective_fr = "Parler à Tiza Battleforge à Ironforge.",
             start = { kind = "npc", id = 1232, name = "Azar Stronghammer", name_fr = "Azar Stronghammer", areaID = 1, uiMapID = 1426, x = 47.6, y = 52.07 },
             nextQuest = { id = 1645, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" },
+            breadcrumbTargets = { { id = 1646, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" } },
         },
         [312] = {
             id = 312, name = "Tundra MacGrann's Stolen Stash", name_fr = "La réserve volée de Tundra MacGrann", level = 12, requiredLevel = 7, raceMask = 4294967373,
@@ -7076,6 +7122,7 @@ FQJ.Zones.zone_1 = {
             start = { kind = "npc", id = 1234, name = "Hogral Bakkan", name_fr = "Hogral Bakkan", areaID = 1, uiMapID = 1426, x = 47.56, y = 52.61 },
             prerequisitesAny = { { id = 2218, name = "Road to Salvation", name_fr = "La voie du salut" } },
             nextQuest = { id = 2298, name = "Kingly Shakedown", name_fr = "Kingly Shakedown" },
+            breadcrumbTargets = { { id = 2298, name = "Kingly Shakedown", name_fr = "Kingly Shakedown" } },
         },
         [466] = {
             id = 466, name = "Search for Incendicite", name_fr = "À la recherche de l'incendicite", level = 22, requiredLevel = 20, raceMask = 4294967373,
@@ -7103,6 +7150,7 @@ FQJ.Zones.zone_1 = {
             objective = "Speak with Pilot Stonegear.", objective_fr = "Parler au Pilote Stonegear.",
             start = { kind = "npc", id = 1340, name = "Mountaineer Kadrell", name_fr = "Montagnard Kadrell", areaID = 38, uiMapID = 1432, x = 34.17, y = 47.84 },
             nextQuest = { id = 466, name = "Search for Incendicite", name_fr = "À la recherche de l'incendicite" },
+            breadcrumbTargets = { { id = 466, name = "Search for Incendicite", name_fr = "À la recherche de l'incendicite" } },
         },
         [2926] = {
             id = 2926, name = "Gnogaine", name_fr = "Gnogaine", level = 27, requiredLevel = 20, raceMask = 4294967373,
@@ -7782,6 +7830,7 @@ FQJ.Zones.zone_12 = {
             start = { kind = "npc", id = 823, name = "Deputy Willem", name_fr = "Adjoint Willem", areaID = 12, uiMapID = 1429, x = 48.17, y = 42.94 },
             prerequisitesAny = { { id = 783, name = "A Threat Within", name_fr = "Menace intérieure" } },
             nextQuest = { id = 33, name = "Wolves Across the Border", name_fr = "Les loups derrière la frontière" },
+            breadcrumbTargets = { { id = 33, name = "Wolves Across the Border", name_fr = "Les loups derrière la frontière" } },
         },
         [7] = {
             id = 7, name = "Kobold Camp Cleanup", name_fr = "Nettoyer le camp des kobolds", level = 2, requiredLevel = 1, raceMask = 4294967373,
@@ -7829,6 +7878,7 @@ FQJ.Zones.zone_12 = {
             objective = "Speak to Priestess Josetta in Elwynn Forest.", objective_fr = "Parler à la prêtresse Josetta dans la Forêt d’Elwynn.",
             start = { kind = "npc", id = 375, name = "Priestess Anetta", name_fr = "Prêtresse Anetta", areaID = 12, uiMapID = 1429, x = 49.81, y = 39.49 },
             nextQuest = { id = 5624, name = "Garments of the Light", name_fr = "Vêtements de la Lumière" },
+            breadcrumbTargets = { { id = 5624, name = "Garments of the Light", name_fr = "Vêtements de la Lumière" } },
         },
         [3903] = {
             id = 3903, name = "Milly Osworth", name_fr = "Milly Osworth", level = 4, requiredLevel = 2, raceMask = 4294967373,
@@ -7836,6 +7886,7 @@ FQJ.Zones.zone_12 = {
             start = { kind = "npc", id = 823, name = "Deputy Willem", name_fr = "Adjoint Willem", areaID = 12, uiMapID = 1429, x = 48.17, y = 42.94 },
             prerequisitesAny = { { id = 33, name = "Wolves Across the Border", name_fr = "Les loups derrière la frontière" } },
             nextQuest = { id = 3904, name = "Milly's Harvest", name_fr = "Les vendanges de Milly" },
+            breadcrumbTargets = { { id = 3904, name = "Milly's Harvest", name_fr = "Les vendanges de Milly" } },
         },
         [3904] = {
             id = 3904, name = "Milly's Harvest", name_fr = "Les vendanges de Milly", level = 4, requiredLevel = 2, raceMask = 4294967373,
@@ -7990,6 +8041,7 @@ FQJ.Zones.zone_12 = {
             objective = "Speak with Harry Burlguard.", objective_fr = "Parler à Harry Burlguard.",
             start = { kind = "npc", id = 913, name = "Lyria Du Lac", name_fr = "Lyria Du Lac", areaID = 12, uiMapID = 1429, x = 41.09, y = 65.77 },
             nextQuest = { id = 1639, name = "Bartleby the Drunk", name_fr = "Bartleby le poivrot" },
+            breadcrumbTargets = { { id = 1639, name = "Bartleby the Drunk", name_fr = "Bartleby le poivrot" } },
         },
         [46] = {
             id = 46, name = "Bounty on Murlocs", name_fr = "Des primes pour les murlocs", level = 10, requiredLevel = 7, raceMask = 4294967373,
@@ -8049,6 +8101,7 @@ FQJ.Zones.zone_12 = {
             objective = "Report to Gakin the Darkbinder in the Mage Quarter of Stormwind.", objective_fr = "Aller voir Gakin le Tisse-noir dans le quartier des mages de Stormwind.",
             start = { kind = "npc", id = 6121, name = "Remen Marcot", name_fr = "Remen Marcot", areaID = 12, uiMapID = 1429, x = 44.49, y = 66.27 },
             nextQuest = { id = 1688, name = "Surena Caledon", name_fr = "Surena Caledon" },
+            breadcrumbTargets = { { id = 1688, name = "Surena Caledon", name_fr = "Surena Caledon" } },
         },
         [147] = {
             id = 147, name = "Manhunt", name_fr = "Chasse à l'homme", level = 10, requiredLevel = 7, raceMask = 4294967373,
@@ -8098,6 +8151,7 @@ FQJ.Zones.zone_12 = {
             objective = "Speak with Jennea Cannon in Stormwind.", objective_fr = "Parler à Jennea Cannon à Stormwind.",
             start = { kind = "npc", id = 328, name = "Zaldimar Wefhellt", name_fr = "Zaldimar Wefhellt", areaID = 12, uiMapID = 1429, x = 43.25, y = 66.19 },
             nextQuest = { id = 1861, name = "Mirror Lake", name_fr = "Le lac Miroir" },
+            breadcrumbTargets = { { id = 1861, name = "Mirror Lake", name_fr = "Le lac Miroir" } },
         },
         [123] = {
             id = 123, name = "The Collector", name_fr = "Le collecteur", level = 10, requiredLevel = 7, raceMask = 4294967373,
@@ -8117,6 +8171,7 @@ FQJ.Zones.zone_12 = {
             start = { kind = "npc", id = 240, name = "Marshal Dughan", name_fr = "Maréchal Dughan", areaID = 12, uiMapID = 1429, x = 42.11, y = 65.93 },
             prerequisitesAny = { { id = 76, name = "The Jasperlode Mine", name_fr = "La mine de Jasperlode" } },
             nextQuest = { id = 11, name = "Riverpaw Gnoll Bounty", name_fr = "Prime pour les gnolls Rivepatte" },
+            breadcrumbTargets = { { id = 11, name = "Riverpaw Gnoll Bounty", name_fr = "Prime pour les gnolls Rivepatte" } },
         },
         [176] = {
             id = 176, name = "Wanted:  \"Hogger\"", name_fr = "On recherche : \"Lardeur\"", level = 11, requiredLevel = 5, raceMask = 4294967373,
@@ -8129,6 +8184,7 @@ FQJ.Zones.zone_12 = {
             objective = "Speak to Duthorian Rall in Stormwind.", objective_fr = "Parler à Duthorian Rall à Stormwind.",
             start = { kind = "npc", id = 927, name = "Brother Wilhelm", name_fr = "Frère Wilhelm", areaID = 12, uiMapID = 1429, x = 41.1, y = 66.04 },
             nextQuest = { id = 1641, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" },
+            breadcrumbTargets = { { id = 1642, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" } },
         },
         [1787] = {
             id = 1787, name = "The Tome of Divinity", name_fr = "Le Tome de divinité", level = 13, requiredLevel = 12, raceMask = 1, classMask = 2,
@@ -8143,6 +8199,7 @@ FQJ.Zones.zone_12 = {
             start = { kind = "npc", id = 917, name = "Keryn Sylvius", name_fr = "Keryn Sylvius", areaID = 12, uiMapID = 1429, x = 43.87, y = 65.94 },
             prerequisitesAny = { { id = 2205, name = "Seek out SI: 7", name_fr = "Chercher le SI:7" } },
             nextQuest = { id = 2281, name = "Redridge Rendezvous", name_fr = "Le Rendez-vous des Carmines" },
+            breadcrumbTargets = { { id = 2281, name = "Redridge Rendezvous", name_fr = "Le Rendez-vous des Carmines" } },
         },
         [7935] = {
             id = 7935, name = "10 Tickets - Last Month's Mutton", name_fr = "10 bons - Mouton du mois dernier", level = 60, requiredLevel = 25, special = true,
@@ -8348,6 +8405,7 @@ FQJ.Zones.zone_10 = {
             id = 163, name = "Raven Hill", name_fr = "Colline-aux-Corbeaux", level = 20, requiredLevel = 17, raceMask = 4294967373,
             objective = "Find out what is haunting Raven Hill.", objective_fr = "Découvrir ce qui hante Colline-aux-Corbeaux.",
             start = { kind = "npc", id = 633, name = "Elaine Carevin", name_fr = "Elaine Carevin", areaID = 10, uiMapID = 1431, x = 75.34, y = 48.75 },
+            breadcrumbTargets = { { id = 5, name = "Jitters' Growling Gut", name_fr = "L'estomac qui gargouille" } },
         },
         [240] = {
             id = 240, name = "Return to Jitters", name_fr = "Retour vers la Tremblotte", level = 20, requiredLevel = 17, raceMask = 4294967373,
@@ -8371,6 +8429,7 @@ FQJ.Zones.zone_10 = {
             id = 164, name = "Deliveries to Sven", name_fr = "Livraison à Sven", level = 23, requiredLevel = 17, raceMask = 4294967373,
             objective = "Deliver the supplies to Sven.", objective_fr = "Ravitailler Sven.",
             start = { kind = "npc", id = 633, name = "Elaine Carevin", name_fr = "Elaine Carevin", areaID = 10, uiMapID = 1431, x = 75.34, y = 48.75 },
+            breadcrumbTargets = { { id = 95, name = "Sven's Revenge", name_fr = "La vengeance de Sven" } },
         },
         [157] = {
             id = 157, name = "Deliver the Thread", name_fr = "Apporter la mèche", level = 24, requiredLevel = 20, raceMask = 4294967373,
@@ -8497,6 +8556,7 @@ FQJ.Zones.zone_10 = {
             id = 165, name = "The Hermit", name_fr = "L'ermite", level = 25, requiredLevel = 17, raceMask = 4294967373,
             objective = "Check on the old man in the shack near Raven Hill cemetery.", objective_fr = "Aller voir le vieil homme dans sa cabane près du cimetière de Colline-aux-Corbeaux.",
             start = { kind = "npc", id = 633, name = "Elaine Carevin", name_fr = "Elaine Carevin", areaID = 10, uiMapID = 1431, x = 75.34, y = 48.75 },
+            breadcrumbTargets = { { id = 148, name = "Supplies from Darkshire", name_fr = "Fournitures en provenance de Darkshire" } },
         },
         [262] = {
             id = 262, name = "The Shadowy Figure", name_fr = "L'obscure silhouette", level = 25, requiredLevel = 20, raceMask = 4294967373,
@@ -8954,6 +9014,7 @@ FQJ.Zones.zone_38 = {
             objective = "Speak with Mountaineer Stormpike.", objective_fr = "Parler au Montagnard Stormpike.",
             start = { kind = "npc", id = 1340, name = "Mountaineer Kadrell", name_fr = "Montagnard Kadrell", areaID = 38, uiMapID = 1432, x = 34.17, y = 47.84 },
             nextQuest = { id = 1338, name = "Stormpike's Order", name_fr = "La mission de Stormpike" },
+            breadcrumbTargets = { { id = 1338, name = "Stormpike's Order", name_fr = "La mission de Stormpike" } },
         },
         [302] = {
             id = 302, name = "Powder to Ironband", name_fr = "De l'explosif pour Ironband", level = 15, requiredLevel = 10, raceMask = 4294967373,
@@ -9056,6 +9117,7 @@ FQJ.Zones.zone_38 = {
             objective = "Speak with Explorer Fellhew.", objective_fr = "Parler à l'Explorateur Fellhew.",
             start = { kind = "npc", id = 1105, name = "Jern Hornhelm", name_fr = "Jern Hornhelm", areaID = 38, uiMapID = 1432, x = 37.24, y = 47.38 },
             nextQuest = { id = 297, name = "Gathering Idols", name_fr = "Réunir les idoles" },
+            breadcrumbTargets = { { id = 297, name = "Gathering Idols", name_fr = "Réunir les idoles" } },
         },
         [255] = {
             id = 255, name = "Mercenaries", name_fr = "Mercenaires", level = 19, requiredLevel = 15, raceMask = 4294967373,
@@ -9688,6 +9750,7 @@ FQJ.Zones.zone_33 = {
             objective = "Travel to Hammerfall in the Arathi Highlands and speak with Zengu.", objective_fr = "Aller au Trépas-d'Orgrim dans les hautes-terres d'Arathi et parler à Zengu.",
             start = { kind = "npc", id = 2497, name = "Nimboya", name_fr = "Nimboya", areaID = 33, uiMapID = 1434, x = 32.16, y = 27.72 },
             nextQuest = { id = 639, name = "Sigil of Strom", name_fr = "Glyphe de Strom" },
+            breadcrumbTargets = { { id = 639, name = "Sigil of Strom", name_fr = "Glyphe de Strom" } },
         },
         [601] = {
             id = 601, name = "Water Elementals", name_fr = "Les élémentaires d'eau", level = 37, requiredLevel = 32, raceMask = 4294967373,
@@ -10057,6 +10120,7 @@ FQJ.Zones.zone_33 = {
             objective = "Speak with Tran'rek in Gadgetzan.", objective_fr = "Parler à Tran'rek à Gadgetzan.",
             start = { kind = "npc", id = 773, name = "Krazek", name_fr = "Krazek", areaID = 33, uiMapID = 1434, x = 26.94, y = 77.21 },
             nextQuest = { id = 2865, name = "Scarab Shells", name_fr = "Les carapaces de Scarabées" },
+            breadcrumbTargets = { { id = 2865, name = "Scarab Shells", name_fr = "Les carapaces de Scarabées" } },
         },
         [593] = {
             id = 593, name = "Filling the Soul Gem", name_fr = "Une âme pour la Gemme", level = 46, requiredLevel = 1, raceMask = 8589934770, special = true,
@@ -10238,6 +10302,7 @@ FQJ.Zones.zone_33 = {
             objective = "Speak with Fleet Master Firallon aboard the Crimson Vale off the coast of Stranglethorn Vale.", objective_fr = "Parlez à l’amiral Firallon, à bord de la Voile cramoisie, au large de la côte de la vallée de Strangleronce.",
             start = { kind = "npc", id = 2545, name = "\"Pretty Boy\" Duncan", name_fr = "Duncan \"le Beau garçon\"", areaID = 33, uiMapID = 1434, x = 27.39, y = 69.42 },
             nextQuest = { id = 4621, name = "Avast Ye, Admiral!", name_fr = "En avant toutes, amiral !" },
+            breadcrumbTargets = { { id = 4621, name = "Avast Ye, Admiral!", name_fr = "En avant toutes, amiral !" } },
         },
         [8110] = {
             id = 8110, name = "Enchanted South Seas Kelp", name_fr = "Le varech enchanté des Mers du sud", level = 60, requiredLevel = 60, classMask = 1024,
@@ -10667,6 +10732,7 @@ FQJ.Zones.zone_8 = {
             objective = "Speak with Neeka Bloodscar.", objective_fr = "Parler à Neeka Bloodscar.",
             start = { kind = "npc", id = 1442, name = "Helgrum the Swift", name_fr = "Helgrum l'Agile", areaID = 8, uiMapID = 1435, x = 47.74, y = 55.2 },
             nextQuest = { id = 1420, name = "Report to Helgrum", name_fr = "Le rapport à Helgrum" },
+            breadcrumbTargets = { { id = 1420, name = "Report to Helgrum", name_fr = "Le rapport à Helgrum" } },
         },
         [1421] = {
             id = 1421, name = "The Lost Caravan", name_fr = "Le chariot perdu", level = 35, requiredLevel = 30, raceMask = 4294967373,
@@ -11117,6 +11183,7 @@ FQJ.Zones.zone_11 = {
             objective = "Speak with Fiora Longears on the docks at Theramore in Dustwallow Marsh.", objective_fr = "S'adresser à Fiora Longears à Theramore.",
             start = { kind = "npc", id = 4455, name = "Red Jack Flint", name_fr = "Jack Flint le rouge", areaID = 11, uiMapID = 1437, x = 9.96, y = 57.96 },
             nextQuest = { id = 1133, name = "Journey to Astranaar", name_fr = "Le voyage vers Astranaar" },
+            breadcrumbTargets = { { id = 1133, name = "Journey to Astranaar", name_fr = "Le voyage vers Astranaar" } },
         },
         [469] = {
             id = 469, name = "Daily Delivery", name_fr = "Livraison quotidienne", level = 21, requiredLevel = 18, raceMask = 4294967373,
@@ -11128,6 +11195,7 @@ FQJ.Zones.zone_11 = {
             objective = "Speak with Mountaineer Rockgar.", objective_fr = "Parler au Montagnard Rockgar.",
             start = { kind = "npc", id = 1340, name = "Mountaineer Kadrell", name_fr = "Montagnard Kadrell", areaID = 38, uiMapID = 1432, x = 34.17, y = 47.84 },
             nextQuest = { id = 455, name = "The Algaz Gauntlet", name_fr = "Le défi d'Algaz" },
+            breadcrumbTargets = { { id = 455, name = "The Algaz Gauntlet", name_fr = "Le défi d'Algaz" } },
         },
         [455] = {
             id = 455, name = "The Algaz Gauntlet", name_fr = "Le défi d'Algaz", level = 21, requiredLevel = 19, raceMask = 4294967373, special = true,
@@ -11140,6 +11208,7 @@ FQJ.Zones.zone_11 = {
             objective = "Find the Greenwarden.", objective_fr = "Trouver le Gouverneur vert.",
             start = { kind = "npc", id = 1239, name = "First Mate Fitzsimmons", name_fr = "Premier officier Fitzsimmons", areaID = 11, uiMapID = 1437, x = 10.9, y = 59.64 },
             nextQuest = { id = 276, name = "Tramping Paws", name_fr = "Piétinements de pattes" },
+            breadcrumbTargets = { { id = 276, name = "Tramping Paws", name_fr = "Piétinements de pattes" } },
         },
         [276] = {
             id = 276, name = "Tramping Paws", name_fr = "Piétinements de pattes", level = 21, requiredLevel = 20, raceMask = 4294967373,
@@ -11265,6 +11334,7 @@ FQJ.Zones.zone_11 = {
             objective = "Speak with Captain Stoutfist.", objective_fr = "Parler au capitaine Stoutfist.",
             start = { kind = "npc", id = 2086, name = "Valstag Ironjaw", name_fr = "Valstag Ironjaw", areaID = 11, uiMapID = 1437, x = 10.1, y = 56.9 },
             nextQuest = { id = 464, name = "War Banners", name_fr = "Bannières de guerre" },
+            breadcrumbTargets = { { id = 464, name = "War Banners", name_fr = "Bannières de guerre" } },
         },
         [299] = {
             id = 299, name = "Uncovering the Past", name_fr = "Découverte du passé", level = 28, requiredLevel = 25, raceMask = 4294967373,
@@ -11462,6 +11532,7 @@ FQJ.Zones.zone_141 = {
             objective = "Speak to Laurna Morninglight in Teldrassil.", objective_fr = "Parler à Laurna Morninglight à Teldrassil.",
             start = { kind = "npc", id = 3595, name = "Shanda", name_fr = "Shanda", areaID = 141, uiMapID = 1438, x = 59.17, y = 40.44 },
             nextQuest = { id = 5621, name = "Garments of the Moon", name_fr = "Vêtements de la lune" },
+            breadcrumbTargets = { { id = 5621, name = "Garments of the Moon", name_fr = "Vêtements de la lune" } },
         },
         [3521] = {
             id = 3521, name = "Iverron's Antidote", name_fr = "Antidote d'Iverron", level = 4, requiredLevel = 2, raceMask = 4294967373,
@@ -11676,6 +11747,7 @@ FQJ.Zones.zone_141 = {
             objective = "Speak with Mathrengyl Bearwalker in the Cenarion Enclave, Darnassus.", objective_fr = "Parler à Mathrengyl Bearwalker, dans l’Enclave cénarienne, à Darnassus.",
             start = { kind = "npc", id = 3602, name = "Kal", name_fr = "Kal", areaID = 141, uiMapID = 1438, x = 55.95, y = 61.56 },
             nextQuest = { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [5629] = {
             id = 5629, name = "Returning Home", name_fr = "Retour à la maison", level = 10, requiredLevel = 10, raceMask = 8, classMask = 16,
@@ -11718,6 +11790,7 @@ FQJ.Zones.zone_141 = {
             objective = "Speak with Dazalar in Dolanaar.", objective_fr = "Parler à Dazalar, à Dolanaar.",
             start = { kind = "npc", id = 3596, name = "Ayanna Everstride", name_fr = "Ayanna Everstride", areaID = 141, uiMapID = 1438, x = 58.66, y = 40.45 },
             nextQuest = { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [931] = {
             id = 931, name = "The Shimmering Frond", name_fr = "Les racines flamboyantes", level = 10, requiredLevel = 4, raceMask = 4294967373,
@@ -11799,6 +11872,7 @@ FQJ.Zones.zone_141 = {
             start = { kind = "npc", id = 3599, name = "Jannok Breezesong", name_fr = "Jannok Breezesong", areaID = 141, uiMapID = 1438, x = 56.38, y = 60.14 },
             prerequisitesAny = { { id = 2241, name = "The Apple Falls", name_fr = "Pomme d'amour" } },
             nextQuest = { id = 2260, name = "Erion's Behest", name_fr = "L'ordre d'Erion" },
+            breadcrumbTargets = { { id = 2260, name = "Erion's Behest", name_fr = "L'ordre d'Erion" } },
         },
         [5672] = {
             id = 5672, name = "Elune's Grace", name_fr = "Grâce d'Elune", level = 20, requiredLevel = 20, raceMask = 8, classMask = 16,
@@ -11834,6 +11908,7 @@ FQJ.Zones.zone_141 = {
             objective = "Find Starfall in Winterspring and speak with Wynd Nightchaser.", objective_fr = "Trouver le village de Pluie-d'Etoiles dans le Berceau-de-l'Hiver et parler à Wynd Nightchaser.",
             start = { kind = "npc", id = 7907, name = "Daryn Lightwind", name_fr = "Daryn Lightwind", areaID = 141, uiMapID = 1438, x = 55.41, y = 92.23 },
             nextQuest = { id = 5244, name = "The Ruins of Kel'Theril", name_fr = "Les ruines de Kel'Theril" },
+            breadcrumbTargets = { { id = 5244, name = "The Ruins of Kel'Theril", name_fr = "Les ruines de Kel'Theril" } },
         },
         [979] = {
             id = 979, name = "Find Ranshalla", name_fr = "Trouver Ranshalla", level = 57, requiredLevel = 52, raceMask = 4294967373,
@@ -12418,6 +12493,7 @@ FQJ.Zones.zone_331 = {
             objective = "Travel to Keeper Albagorm on Stonetalon Peak.", objective_fr = "Voyager pour aller voir le Gardien Albagorm au pic des Serres-Rocheuses.",
             start = { kind = "npc", id = 3996, name = "Faldreas Goeth'Shael", name_fr = "Faldreas Goeth'Shael", areaID = 331, uiMapID = 1440, x = 35.77, y = 49.1 },
             nextQuest = { id = 1057, name = "Reclaiming the Charred Vale", name_fr = "À la reconquête du Val calciné" },
+            breadcrumbTargets = { { id = 1057, name = "Reclaiming the Charred Vale", name_fr = "À la reconquête du Val calciné" } },
         },
         [6442] = {
             id = 6442, name = "Naga at the Zoram Strand", name_fr = "Des nagas sur la grève de Zoram", level = 19, requiredLevel = 14, raceMask = 8589934770,
@@ -12472,6 +12548,7 @@ FQJ.Zones.zone_331 = {
             objective = "Find Kaela Shadowspear overlooking the valley entering Windshear Crag in the Stonetalon Mountains.", objective_fr = "Retrouver Kaela Shadowspear qui surveille la vallée à l'entrée de la combe des Cisailles dans les Serres-Rocheuses.",
             start = { kind = "npc", id = 4079, name = "Sentinel Thenysil", name_fr = "Sentinelle Thenysil", areaID = 331, uiMapID = 1440, x = 34.89, y = 49.79 },
             nextQuest = { id = 1085, name = "On Guard in Stonetalon", name_fr = "De garde dans les Serres-Rocheuses" },
+            breadcrumbTargets = { { id = 1085, name = "On Guard in Stonetalon", name_fr = "De garde dans les Serres-Rocheuses" } },
         },
         [1085] = {
             id = 1085, name = "On Guard in Stonetalon", name_fr = "De garde dans les Serres-Rocheuses", level = 21, requiredLevel = 17, raceMask = 4294967373,
@@ -12895,6 +12972,7 @@ FQJ.Zones.zone_400 = {
             objective = "Bring the Urgent Message to Cliffwatcher Longhorn at Freewind Post.", objective_fr = "Apporter le Message urgent au garde-falaise Longhorn au Poste de Librevent.",
             start = { kind = "npc", id = 10079, name = "Brave Moonhorn", name_fr = "Brave Moonhorn", areaID = 400, uiMapID = 1441, x = 32.24, y = 22.17 },
             nextQuest = { id = 4841, name = "Pacify the Centaur", name_fr = "Pacifier les centaures" },
+            breadcrumbTargets = { { id = 4841, name = "Pacify the Centaur", name_fr = "Pacifier les centaures" } },
         },
         [4841] = {
             id = 4841, name = "Pacify the Centaur", name_fr = "Pacifier les centaures", level = 25, requiredLevel = 23, raceMask = 8589934770,
@@ -13294,6 +13372,7 @@ FQJ.Zones.zone_400 = {
             objective = "Speak with Wizzle Brassbolts in the Shimmering Flats.", objective_fr = "Parler à Wizzle Brassbolts dans les Salines.",
             start = { kind = "npc", id = 6169, name = "Klockmort Spannerspan", name_fr = "Klockmort Spannerspan", areaID = 1537, uiMapID = 1455, x = 67.92, y = 46.1 },
             nextQuest = { id = 2770, name = "Gahz'rilla", name_fr = "Gahz'rilla" },
+            breadcrumbTargets = { { id = 2770, name = "Gahz'rilla", name_fr = "Gahz'rilla" } },
         },
         [2770] = {
             id = 2770, name = "Gahz'rilla", name_fr = "Gahz'rilla", level = 50, requiredLevel = 40,
@@ -13320,6 +13399,7 @@ FQJ.Zones.zone_406 = {
             id = 1061, name = "The Spirits of Stonetalon", name_fr = "Les esprits des Serres-Rocheuses", level = 17, requiredLevel = 13, raceMask = 8589934770,
             objective = "Speak with Seereth Stonebreak in the Stonetalon Mountains.", objective_fr = "Parler à Seereth Stonebreak dans les Serres-Rocheuses.",
             start = { kind = "npc", id = 4047, name = "Zor Lonetree", name_fr = "Zor Lonetree", areaID = 1637, uiMapID = 1454, x = 38.93, y = 38.4 },
+            breadcrumbTargets = { { id = 1062, name = "Goblin Invaders", name_fr = "Les invasions gobelines" } },
         },
         [6548] = {
             id = 6548, name = "Avenge My Village", name_fr = "Vengez mon village !", level = 18, requiredLevel = 12, raceMask = 8589934770,
@@ -13371,6 +13451,7 @@ FQJ.Zones.zone_406 = {
             objective = "Report to Kadrak at the watch tower in northern Barrens.", objective_fr = "Faire un rapport à Kadrak, dans la tour de guet, dans le nord des Tarides.",
             start = { kind = "npc", id = 11821, name = "Darn Talongrip", name_fr = "Darn Talongrip", areaID = 406, uiMapID = 1442, x = 73.25, y = 94.89 },
             nextQuest = { id = 6543, name = "The Warsong Reports", name_fr = "Les rapports Warsong" },
+            breadcrumbTargets = { { id = 6543, name = "The Warsong Reports", name_fr = "Les rapports Warsong" } },
         },
         [6481] = {
             id = 6481, name = "Earthen Arise", name_fr = "Un Terrestre se lève", level = 20, requiredLevel = 14, raceMask = 8589934770,
@@ -13486,6 +13567,7 @@ FQJ.Zones.zone_406 = {
             objective = "Speak to Je'neu Sancrea in Ashenvale.", objective_fr = "Parler à Je'neu Sancrea, à Ashenvale.",
             start = { kind = "npc", id = 11862, name = "Tsunaman", name_fr = "Tsunaman", areaID = 406, uiMapID = 1442, x = 47.36, y = 64.25 },
             nextQuest = { id = 6563, name = "The Essence of Aku'Mai", name_fr = "L'Essence d'Aku'Mai" },
+            breadcrumbTargets = { { id = 6563, name = "The Essence of Aku'Mai", name_fr = "L'Essence d'Aku'Mai" } },
         },
         [1082] = {
             id = 1082, name = "Update for Sentinel Thenysil", name_fr = "Une mise à jour pour la Sentinelle Thenysil", level = 22, requiredLevel = 17, raceMask = 4294967373,
@@ -13591,6 +13673,7 @@ FQJ.Zones.zone_406 = {
             objective = "Speak with Master Mechanic Castpipe in Ironforge.", objective_fr = "Parler au Maître mécanicien Castpipe, à Ironforge.",
             start = { kind = "npc", id = 4077, name = "Gaxim Rustfizzle", name_fr = "Gaxim Rustfizzle", areaID = 406, uiMapID = 1442, x = 59.52, y = 67.15 },
             nextQuest = { id = 2930, name = "Data Rescue", name_fr = "Sauvetage de données" },
+            breadcrumbTargets = { { id = 2930, name = "Data Rescue", name_fr = "Sauvetage de données" } },
         },
         [1081] = {
             id = 1081, name = "Reception from Tyrande", name_fr = "Réception par Tyrande", level = 28, requiredLevel = 17, raceMask = 4294967373,
@@ -13666,11 +13749,13 @@ FQJ.Zones.zone_405 = {
             objective = "Speak with Regthar Deathgate.", objective_fr = "Discuter avec Regthar Deathgate.",
             start = { kind = "npc", id = 2229, name = "Krusk", name_fr = "Krusk", areaID = 267, uiMapID = 1424, x = 63.24, y = 20.66 },
             nextQuest = { id = 1362, name = "The Kolkar of Desolace", name_fr = "Les Kolkar de Désolace" },
+            breadcrumbTargets = { { id = 1362, name = "The Kolkar of Desolace", name_fr = "Les Kolkar de Désolace" } },
         },
         [1362] = {
             id = 1362, name = "The Kolkar of Desolace", name_fr = "Les Kolkar de Désolace", level = 32, requiredLevel = 30, raceMask = 8589934770,
             objective = "Speak with Felgur Twocuts at Ghost Walker Post in Desolace.", objective_fr = "Discuter avec Felgur Twocuts au poste de Rôdeur-fantôme en Désolace.",
             start = { kind = "npc", id = 3389, name = "Regthar Deathgate", name_fr = "Regthar Deathgate", areaID = 17, uiMapID = 1413, x = 45.34, y = 28.41 },
+            breadcrumbTargets = { { id = 1365, name = "Khan Dez'hepah", name_fr = "Khan Dez'hepah" } },
         },
         [1369] = {
             id = 1369, name = "Broken Tears", name_fr = "Larmes brisées", level = 33, requiredLevel = 30,
@@ -13893,6 +13978,7 @@ FQJ.Zones.zone_405 = {
             objective = "Speak with Brother Anton in Desolace.", objective_fr = "Adressez-vous au frère Anton, en Désolace.",
             start = { kind = "npc", id = 12336, name = "Brother Crowley", name_fr = "Frère Crowley", areaID = 1519, uiMapID = 1453, x = 52.62, y = 43.18 },
             nextQuest = { id = 261, name = "Down the Scarlet Path", name_fr = "Sur le chemin écarlate" },
+            breadcrumbTargets = { { id = 261, name = "Down the Scarlet Path", name_fr = "Sur le chemin écarlate" } },
         },
         [261] = {
             id = 261, name = "Down the Scarlet Path", name_fr = "Sur le chemin écarlate", level = 39, requiredLevel = 34, raceMask = 4294967373,
@@ -14563,6 +14649,7 @@ FQJ.Zones.zone_357 = {
             start = { kind = "npc", id = 7736, name = "Innkeeper Shyria", name_fr = "Aubergiste Shyria", areaID = 357, uiMapID = 1444, x = 30.97, y = 43.49 },
             prerequisitesAny = { { id = 3785, name = "Morrowgrain Research", name_fr = "Recherches sur la Fibre d'aurore" } },
             nextQuest = { id = 3791, name = "The Mystery of Morrowgrain", name_fr = "Le Mystère des Fibres d'aurore" },
+            breadcrumbTargets = { { id = 3791, name = "The Mystery of Morrowgrain", name_fr = "Le Mystère des Fibres d'aurore" } },
         },
         [3127] = {
             id = 3127, name = "Mountain Giant Muisek", name_fr = "Géant des montagnes miniaturisé", level = 50, requiredLevel = 40, raceMask = 8589934770,
@@ -14897,6 +14984,7 @@ FQJ.Zones.zone_15 = {
             objective = "Speak with Morgan Stern in Theramore.", objective_fr = "Parler à Morgan Stern à Theramore.",
             start = { kind = "npc", id = 1141, name = "Angus Stern", name_fr = "Angus Stern", areaID = 1519, uiMapID = 1453, x = 51.79, y = 93.64 },
             nextQuest = { id = 1204, name = "Mudrock Soup and Bugs", name_fr = "Soupe de Rochefange aux insectes" },
+            breadcrumbTargets = { { id = 1204, name = "Mudrock Soup and Bugs", name_fr = "Soupe de Rochefange aux insectes" } },
         },
         [1204] = {
             id = 1204, name = "Mudrock Soup and Bugs", name_fr = "Soupe de Rochefange aux insectes", level = 38, requiredLevel = 33, raceMask = 4294967373,
@@ -15209,6 +15297,7 @@ FQJ.Zones.zone_440 = {
             objective = "Speak with Stoley in Steamwheedle Port.", objective_fr = "Parler à Stoley, à Port Gentepression.",
             start = { kind = "npc", id = 2501, name = "\"Sea Wolf\" MacKinley", name_fr = "MacKinley \"Loup des mers\"", areaID = 33, uiMapID = 1434, x = 27.78, y = 77.07 },
             nextQuest = { id = 2873, name = "Stoley's Shipment", name_fr = "Chargement de Stoley" },
+            breadcrumbTargets = { { id = 2873, name = "Stoley's Shipment", name_fr = "Chargement de Stoley" } },
         },
         [2873] = {
             id = 2873, name = "Stoley's Shipment", name_fr = "Chargement de Stoley", level = 45, requiredLevel = 40,
@@ -15483,6 +15572,7 @@ FQJ.Zones.zone_440 = {
             objective = "Speak with Yuka Screwspigot in the Burning Steppes.", objective_fr = "Parler à Yuka Screwspigot dans les Steppes ardentes.",
             start = { kind = "npc", id = 9706, name = "Yorba Screwspigot", name_fr = "Yorba Screwspigot", areaID = 440, uiMapID = 1446, x = 67.04, y = 24.01 },
             nextQuest = { id = 4136, name = "Ribbly Screwspigot", name_fr = "Ribbly Screwspigot" },
+            breadcrumbTargets = { { id = 4136, name = "Ribbly Screwspigot", name_fr = "Ribbly Screwspigot" } },
         },
         [4508] = {
             id = 4508, name = "Calm Before the Storm", name_fr = "Le calme avant la tempête", level = 54, requiredLevel = 50, raceMask = 4294967373,
@@ -16655,6 +16745,7 @@ FQJ.Zones.zone_361 = {
             objective = "Find Starfall Village in Winterspring and speak with Wynd Nightchaser.", objective_fr = "Trouver le village de Pluie-d'Etoiles dans le Berceau-de-l'Hiver, et parler à Wynd Nightchaser.",
             start = { kind = "npc", id = 10924, name = "Ivy Leafrunner", name_fr = "Ivy Leafrunner", areaID = 361, uiMapID = 1448, x = 50.96, y = 81.58 },
             nextQuest = { id = 5244, name = "The Ruins of Kel'Theril", name_fr = "Les ruines de Kel'Theril" },
+            breadcrumbTargets = { { id = 5244, name = "The Ruins of Kel'Theril", name_fr = "Les ruines de Kel'Theril" } },
         },
         [4521] = {
             id = 4521, name = "Wild Guardians", name_fr = "Gardiens sauvages", level = 56, requiredLevel = 52, raceMask = 8589934770,
@@ -17541,6 +17632,7 @@ FQJ.Zones.zone_1377 = {
             objective = "Speak with Aurel Goldleaf in Cenarion Hold.", objective_fr = "Parlez à Aurel Feuilledor au Fort cénarien.",
             start = { kind = "npc", id = 15270, name = "Huum Wildmane", name_fr = "Huum Wildmane", areaID = 1377, uiMapID = 1451, x = 48.62, y = 37.87 },
             nextQuest = { id = 8332, name = "Dukes of the Council", name_fr = "Les ducs du Conseil" },
+            breadcrumbTargets = { { id = 8332, name = "Dukes of the Council", name_fr = "Les ducs du Conseil" } },
         },
         [8737] = {
             id = 8737, name = "Azure Templar", name_fr = "Le templier d'azur", level = 60, requiredLevel = 60, special = true,
@@ -17619,6 +17711,7 @@ FQJ.Zones.zone_1377 = {
             start = { kind = "npc", id = 15282, name = "Aurel Goldleaf", name_fr = "Aurel Goldleaf", areaID = 1377, uiMapID = 1451, x = 51.96, y = 38.16 },
             prerequisitesAny = { { id = 8332, name = "Dukes of the Council", name_fr = "Les ducs du Conseil" } },
             nextQuest = { id = 8348, name = "Signet of the Dukes", name_fr = "La chevalière des ducs" },
+            breadcrumbTargets = { { id = 8348, name = "Signet of the Dukes", name_fr = "La chevalière des ducs" } },
         },
         [8351] = {
             id = 8351, name = "Bor Wishes to Speak", name_fr = "Bor souhaite vous parler", level = 60, requiredLevel = 60,
@@ -17626,6 +17719,7 @@ FQJ.Zones.zone_1377 = {
             start = { kind = "npc", id = 15282, name = "Aurel Goldleaf", name_fr = "Aurel Goldleaf", areaID = 1377, uiMapID = 1451, x = 51.96, y = 38.16 },
             prerequisitesAny = { { id = 8341, name = "Lords of the Council", name_fr = "Les seigneurs du conseil" } },
             nextQuest = { id = 8352, name = "Scepter of the Council", name_fr = "Le sceptre du Conseil" },
+            breadcrumbTargets = { { id = 8352, name = "Scepter of the Council", name_fr = "Le sceptre du Conseil" } },
         },
         [8308] = {
             id = 8308, name = "Brann Bronzebeard's Lost Letter", name_fr = "La lettre perdue de Brann Bronzebeard", level = 60, requiredLevel = 58,
@@ -17792,6 +17886,7 @@ FQJ.Zones.zone_1377 = {
             objective = "Speak with Aurel Goldleaf in Cenarion Hold.", objective_fr = "Parlez à Aurel Feuilledor au Fort cénarien.",
             start = { kind = "npc", id = 15270, name = "Huum Wildmane", name_fr = "Huum Wildmane", areaID = 1377, uiMapID = 1451, x = 48.62, y = 37.87 },
             nextQuest = { id = 8341, name = "Lords of the Council", name_fr = "Les seigneurs du conseil" },
+            breadcrumbTargets = { { id = 8341, name = "Lords of the Council", name_fr = "Les seigneurs du conseil" } },
         },
         [8541] = {
             id = 8541, name = "Grinding Stones for the Guard", name_fr = "Des silex à aiguiser pour la Garde", level = 60, requiredLevel = 60, raceMask = 4294967373, special = true,
@@ -18268,6 +18363,7 @@ FQJ.Zones.zone_618 = {
             objective = "Speak with Winna Hazzard in Felwood.", objective_fr = "Parler à Winna Hazzard, à Gangrebois.",
             start = { kind = "npc", id = 11755, name = "Harlo Wigglesworth", name_fr = "Harlo Wigglesworth", areaID = 618, uiMapID = 1452, x = 61.12, y = 38.43 },
             nextQuest = { id = 4505, name = "Well of Corruption", name_fr = "Puits de la corruption" },
+            breadcrumbTargets = { { id = 4505, name = "Well of Corruption", name_fr = "Puits de la corruption" } },
         },
         [4809] = {
             id = 4809, name = "Chillwind Horns", name_fr = "Cornes de Noroît", level = 54, requiredLevel = 50,
@@ -18334,6 +18430,7 @@ FQJ.Zones.zone_618 = {
             objective = "Find Donova Snowden near the hot springs in Winterspring.", objective_fr = "Trouver Donova Snowden, à côté des sources chaudes du Berceau-de-l'Hiver.",
             start = { kind = "npc", id = 11754, name = "Meggi Peppinrocker", name_fr = "Meggi Peppinrocker", areaID = 618, uiMapID = 1452, x = 60.66, y = 38.17 },
             nextQuest = { id = 5082, name = "Threat of the Winterfall", name_fr = "La menace des Tombe-hiver" },
+            breadcrumbTargets = { { id = 5082, name = "Threat of the Winterfall", name_fr = "La menace des Tombe-hiver" } },
         },
         [5245] = {
             id = 5245, name = "Troubled Spirits of Kel'Theril", name_fr = "Les Esprits troublés de Kel'Theril", level = 56, requiredLevel = 53, raceMask = 4294967373,
@@ -18439,6 +18536,7 @@ FQJ.Zones.zone_618 = {
             objective = "Speak with Jaron Stoneshaper at Starfall Village.", objective_fr = "Parler à Jaron Stoneshaper, au village de Pluie-d'Etoiles.",
             start = { kind = "npc", id = 11755, name = "Harlo Wigglesworth", name_fr = "Harlo Wigglesworth", areaID = 618, uiMapID = 1452, x = 61.12, y = 38.43 },
             nextQuest = { id = 4861, name = "Enraged Wildkin", name_fr = "Les Indomptables enragés" },
+            breadcrumbTargets = { { id = 4861, name = "Enraged Wildkin", name_fr = "Les Indomptables enragés" } },
         },
         [4901] = {
             id = 4901, name = "Guardians of the Altar", name_fr = "Les gardiens de l'autel", level = 59, requiredLevel = 52, raceMask = 4294967373, special = true,
@@ -18634,6 +18732,7 @@ FQJ.Zones.zone_618 = {
             start = { kind = "npc", id = 10468, name = "Felnok Steelspring", name_fr = "Felnok Steelspring", areaID = 618, uiMapID = 1452, x = 61.63, y = 38.61 },
             prerequisitesAny = { { id = 4810, name = "Return to Tinkee", name_fr = "Retourner voir Tinkee" } },
             nextQuest = { id = 4734, name = "Egg Freezing", name_fr = "Un oeuf congelé" },
+            breadcrumbTargets = { { id = 4734, name = "Egg Freezing", name_fr = "Un oeuf congelé" } },
         },
         [4807] = {
             id = 4807, name = "Wildkin E'ko", name_fr = "L'E'ko des Indomptables", level = 60, requiredLevel = 55, special = true,
@@ -18770,12 +18869,14 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Grif Wildheart in Kharanos.", objective_fr = "Parler à Grif Wildheart, à Kharanos.",
             start = { kind = "npc", id = 5515, name = "Einris Brightspear", name_fr = "Einris Brightspear", areaID = 1519, uiMapID = 1453, x = 67.35, y = 36.25 },
             nextQuest = { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [6722] = {
             id = 6722, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 8, classMask = 4,
             objective = "Speak with Dazalar in Dolanaar.", objective_fr = "Parler à Dazalar, à Dolanaar.",
             start = { kind = "npc", id = 5515, name = "Einris Brightspear", name_fr = "Einris Brightspear", areaID = 1519, uiMapID = 1453, x = 67.35, y = 36.25 },
             nextQuest = { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [1790] = {
             id = 1790, name = "The Symbol of Life", name_fr = "Le Symbole de vie", level = 12, requiredLevel = 12, raceMask = 1, classMask = 2, special = true,
@@ -18799,6 +18900,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak to Tiza Battleforge in Ironforge.", objective_fr = "Parler à Tiza Battleforge à Ironforge.",
             start = { kind = "npc", id = 928, name = "Lord Grayson Shadowbreaker", name_fr = "Seigneur Grayson Shadowbreaker", areaID = 1519, uiMapID = 1453, x = 48.43, y = 50.22 },
             nextQuest = { id = 1645, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" },
+            breadcrumbTargets = { { id = 1646, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" } },
         },
         [1644] = {
             id = 1644, name = "The Tome of Divinity", name_fr = "Le Tome de divinité", level = 13, requiredLevel = 12, raceMask = 1, classMask = 2,
@@ -18839,6 +18941,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Grimand Elmore.", objective_fr = "Parler à Grimand Elmore.",
             start = { kind = "npc", id = 514, name = "Smith Argus", name_fr = "Argus le forgeron", areaID = 12, uiMapID = 1429, x = 41.71, y = 65.54 },
             nextQuest = { id = 353, name = "Stormpike's Delivery", name_fr = "Livraison pour Stormpike" },
+            breadcrumbTargets = { { id = 353, name = "Stormpike's Delivery", name_fr = "Livraison pour Stormpike" } },
         },
         [1921] = {
             id = 1921, name = "Gathering Materials", name_fr = "Rassembler les matériaux", level = 15, requiredLevel = 15, raceMask = 65, classMask = 128,
@@ -18957,6 +19060,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Yorus Barleybrew.", objective_fr = "Parler à Yorus Barleybrew.",
             start = { kind = "npc", id = 5479, name = "Wu Shen", name_fr = "Wu Shen", areaID = 1519, uiMapID = 1453, x = 80.55, y = 59.87 },
             nextQuest = { id = 1699, name = "The Rethban Gauntlet", name_fr = "Le défi de Rethban" },
+            breadcrumbTargets = { { id = 1699, name = "The Rethban Gauntlet", name_fr = "Le défi de Rethban" } },
         },
         [1653] = {
             id = 1653, name = "The Test of Righteousness", name_fr = "Le test de droiture", level = 21, requiredLevel = 20, raceMask = 5, classMask = 2,
@@ -19023,6 +19127,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Travel to Gershala Nightwhisper in Auberdine.", objective_fr = "Aller voir Gershala Nightwhisper à Auberdine.",
             start = { kind = "npc", id = 4984, name = "Argos Nightwhisper", name_fr = "Argos Nightwhisper", areaID = 1519, uiMapID = 1453, x = 36.24, y = 67.61 },
             nextQuest = { id = 1275, name = "Researching the Corruption", name_fr = "Recherches sur la corruption" },
+            breadcrumbTargets = { { id = 1275, name = "Researching the Corruption", name_fr = "Recherches sur la corruption" } },
         },
         [1942] = {
             id = 1942, name = "Astral Knot Garment", name_fr = "L'Habit du noeud astral", level = 26, requiredLevel = 26, raceMask = 65, classMask = 128,
@@ -19035,6 +19140,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with High Sorcerer Andromath.", objective_fr = "Aller voir le Grand Sorcier Andromath.",
             start = { kind = "npc", id = 5497, name = "Jennea Cannon", name_fr = "Jennea Cannon", areaID = 1519, uiMapID = 1453, x = 49.56, y = 85.8 },
             nextQuest = { id = 1938, name = "Ur's Treatise on Shadow Magic", name_fr = "Traité d'Ur sur la Magie des Ombres" },
+            breadcrumbTargets = { { id = 1938, name = "Ur's Treatise on Shadow Magic", name_fr = "Traité d'Ur sur la Magie des Ombres" } },
         },
         [1940] = {
             id = 1940, name = "Pristine Spider Silk", name_fr = "Soie d'araignée en parfait état", level = 26, requiredLevel = 26, raceMask = 65, classMask = 128,
@@ -19057,6 +19163,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Tinkmaster Overspark in Ironforge.", objective_fr = "Parler au maître-artisan Overspark à Ironforge.",
             start = { kind = "npc", id = 7917, name = "Brother Sarno", name_fr = "Frère Sarno", areaID = 1519, uiMapID = 1453, x = 51.05, y = 48.39 },
             nextQuest = { id = 2922, name = "Save Techbot's Brain!", name_fr = "Sauver le cerveau de Techbot !" },
+            breadcrumbTargets = { { id = 2922, name = "Save Techbot's Brain!", name_fr = "Sauver le cerveau de Techbot !" } },
         },
         [1705] = {
             id = 1705, name = "Burning Blood", name_fr = "Le sang ardent", level = 28, requiredLevel = 20, raceMask = 4294967373, classMask = 1,
@@ -19082,6 +19189,7 @@ FQJ.Zones.zone_1519 = {
             start = { kind = "npc", id = 5413, name = "Furen Longbeard", name_fr = "Furen Longbeard", areaID = 1519, uiMapID = 1453, x = 64.62, y = 37.23 },
             prerequisitesAny = { { id = 1701, name = "Fire Hardened Mail", name_fr = "Une cotte de mailles en acier trempé" } },
             nextQuest = { id = 1705, name = "Burning Blood", name_fr = "Le sang ardent" },
+            breadcrumbTargets = { { id = 1705, name = "Burning Blood", name_fr = "Le sang ardent" } },
         },
         [1704] = {
             id = 1704, name = "Klockmort Spannerspan", name_fr = "Klockmort Spannerspan", level = 28, requiredLevel = 20, raceMask = 68, classMask = 1,
@@ -19089,6 +19197,7 @@ FQJ.Zones.zone_1519 = {
             start = { kind = "npc", id = 5413, name = "Furen Longbeard", name_fr = "Furen Longbeard", areaID = 1519, uiMapID = 1453, x = 64.62, y = 37.23 },
             prerequisitesAny = { { id = 1701, name = "Fire Hardened Mail", name_fr = "Une cotte de mailles en acier trempé" } },
             nextQuest = { id = 1708, name = "Iron Coral", name_fr = "Le corail de fer" },
+            breadcrumbTargets = { { id = 1708, name = "Iron Coral", name_fr = "Le corail de fer" } },
         },
         [1703] = {
             id = 1703, name = "Mathiel", name_fr = "Mathiel", level = 28, requiredLevel = 20, raceMask = 8, classMask = 1,
@@ -19096,6 +19205,7 @@ FQJ.Zones.zone_1519 = {
             start = { kind = "npc", id = 5413, name = "Furen Longbeard", name_fr = "Furen Longbeard", areaID = 1519, uiMapID = 1453, x = 64.62, y = 37.23 },
             prerequisitesAny = { { id = 1701, name = "Fire Hardened Mail", name_fr = "Une cotte de mailles en acier trempé" } },
             nextQuest = { id = 1710, name = "Sunscorched Shells", name_fr = "Coquilles desséchées au soleil" },
+            breadcrumbTargets = { { id = 1710, name = "Sunscorched Shells", name_fr = "Coquilles desséchées au soleil" } },
         },
         [1241] = {
             id = 1241, name = "The Missing Diplomat", name_fr = "Un diplomate a disparu", level = 28, requiredLevel = 28, raceMask = 4294967373,
@@ -19181,6 +19291,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Strahad Farsan in the Barrens.", objective_fr = "Parler à Strahad Farsan dans les Tarides.",
             start = { kind = "npc", id = 6122, name = "Gakin the Darkbinder", name_fr = "Gakin le Tisse-noir", areaID = 1519, uiMapID = 1453, x = 39.22, y = 85.23 },
             nextQuest = { id = 1758, name = "Tome of the Cabal", name_fr = "Tome de la Cabale" },
+            breadcrumbTargets = { { id = 1758, name = "Tome of the Cabal", name_fr = "Tome de la Cabale" } },
         },
         [1244] = {
             id = 1244, name = "The Missing Diplomat", name_fr = "Un diplomate a disparu", level = 30, requiredLevel = 28, raceMask = 4294967373,
@@ -19222,6 +19333,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 461, name = "Demisette Cloyce", name_fr = "Demisette Cloyce", areaID = 1519, uiMapID = 1453, x = 39.24, y = 84.96 },
             nextQuest = { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" },
+            breadcrumbTargets = { { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" } },
         },
         [2745] = {
             id = 2745, name = "Infiltrating the Castle", name_fr = "En infiltrant le Château", level = 31, requiredLevel = 16, raceMask = 4294967373,
@@ -19282,6 +19394,7 @@ FQJ.Zones.zone_1519 = {
             id = 690, name = "Malin's Request", name_fr = "La demande de Malin", level = 32, requiredLevel = 30, raceMask = 4294967373,
             objective = "Find Skuerto at Refuge Pointe in the Arathi Highlands.", objective_fr = "Trouver Skuerto au Refuge de l'Ornière dans les hautes-terres d'Arathi.",
             start = { kind = "npc", id = 2708, name = "Archmage Malin", name_fr = "Archimage Malin", areaID = 1519, uiMapID = 1453, x = 50.5, y = 87.47 },
+            breadcrumbTargets = { { id = 691, name = "Worth Its Weight in Gold", name_fr = "Valoir son poids en or" } },
         },
         [1248] = {
             id = 1248, name = "The Missing Diplomat", name_fr = "Un diplomate a disparu", level = 33, requiredLevel = 28, raceMask = 4294967373,
@@ -19315,12 +19428,14 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Vincent Hyal in Menethil Harbor.", objective_fr = "Discuter avec Vincent Hyal au Port de Menethil.",
             start = { kind = "npc", id = 5081, name = "Connor Rivers", name_fr = "Connor Rivers", areaID = 1519, uiMapID = 1453, x = 51.12, y = 95.52 },
             nextQuest = { id = 1302, name = "James Hyal", name_fr = "James Hyal" },
+            breadcrumbTargets = { { id = 1302, name = "James Hyal", name_fr = "James Hyal" } },
         },
         [4968] = {
             id = 4968, name = "Knowledge of the Orb of Orahil", name_fr = "Connaissance de l'Orbe d'Orahil", level = 35, requiredLevel = 35, raceMask = 8589934770, classMask = 256,
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 461, name = "Demisette Cloyce", name_fr = "Demisette Cloyce", areaID = 1519, uiMapID = 1453, x = 39.24, y = 84.96 },
             nextQuest = { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" },
+            breadcrumbTargets = { { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" } },
         },
         [1265] = {
             id = 1265, name = "The Missing Diplomat", name_fr = "Un diplomate a disparu", level = 35, requiredLevel = 28, raceMask = 4294967373, special = true,
@@ -19451,6 +19566,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Watchmaster Sorigal.", objective_fr = "Parler au Maître de guet Sorigal.",
             start = { kind = "npc", id = 5694, name = "High Sorcerer Andromath", name_fr = "Grand sorcier Andromath", areaID = 1519, uiMapID = 1453, x = 48.71, y = 87.62 },
             nextQuest = { id = 1395, name = "Supplies for Nethergarde", name_fr = "Fournitures pour Rempart-du-Néant" },
+            breadcrumbTargets = { { id = 1395, name = "Supplies for Nethergarde", name_fr = "Fournitures pour Rempart-du-Néant" } },
         },
         [3630] = {
             id = 3630, name = "Gnome Engineering", name_fr = "Ingénierie des gnomes", level = 47, requiredLevel = 30, raceMask = 4294967373,
@@ -19467,12 +19583,14 @@ FQJ.Zones.zone_1519 = {
             objective = "Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.", objective_fr = "Trouver le commandant Ashlam Valorfist. Son camp de base est situé au camp du Noroît, au nord des montagnes d'Alterac.",
             start = { kind = "npc", id = 2198, name = "Crier Goodman", name_fr = "Crieur Goodman", areaID = 1519, uiMapID = 1453, x = 56.39, y = 74.09 },
             nextQuest = { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" },
+            breadcrumbTargets = { { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" } },
         },
         [3789] = {
             id = 3789, name = "Assisting Arch Druid Staghelm", name_fr = "Assister l'archidruide Staghelm", level = 50, requiredLevel = 47, raceMask = 4294967373,
             objective = "Speak with Arch Druid Fandral Staghelm in Darnassus.", objective_fr = "Parler à l'archidruide Fandral Staghelm à Darnassus.",
             start = { kind = "npc", id = 6740, name = "Innkeeper Allison", name_fr = "Aubergiste Allison", areaID = 1519, uiMapID = 1453, x = 60.39, y = 75.27 },
             nextQuest = { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [1475] = {
             id = 1475, name = "Into The Temple of Atal'Hakkar", name_fr = "Dans le temple d'Atal'Hakkar", level = 50, requiredLevel = 41, raceMask = 4294967373,
@@ -19487,6 +19605,7 @@ FQJ.Zones.zone_1519 = {
             start = { kind = "npc", id = 5566, name = "Tannysa", name_fr = "Tannysa", areaID = 1519, uiMapID = 1453, x = 54.29, y = 84.1 },
             prerequisitesAny = { { id = 3785, name = "Morrowgrain Research", name_fr = "Recherches sur la Fibre d'aurore" } },
             nextQuest = { id = 3791, name = "The Mystery of Morrowgrain", name_fr = "Le Mystère des Fibres d'aurore" },
+            breadcrumbTargets = { { id = 3791, name = "The Mystery of Morrowgrain", name_fr = "Le Mystère des Fibres d'aurore" } },
         },
         [8419] = {
             id = 8419, name = "An Imp's Request", name_fr = "La demande d'un diablotin", level = 52, requiredLevel = 50, classMask = 256,
@@ -19505,6 +19624,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak to Commander Ashlam Valorfist at Chillwind Camp.", objective_fr = "Parler au commandant Ashlam Vaillepoing au Camp du Noroît.",
             start = { kind = "npc", id = 928, name = "Lord Grayson Shadowbreaker", name_fr = "Seigneur Grayson Shadowbreaker", areaID = 1519, uiMapID = 1453, x = 48.43, y = 50.22 },
             nextQuest = { id = 8414, name = "Dispelling Evil", name_fr = "La dissipation du mal" },
+            breadcrumbTargets = { { id = 8414, name = "Dispelling Evil", name_fr = "La dissipation du mal" } },
         },
         [5048] = {
             id = 5048, name = "Good Natured Emma", name_fr = "Emma la bonne pâte", level = 52, requiredLevel = 50, raceMask = 4294967373,
@@ -19524,12 +19644,14 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Latronicus Moonspear at the Feathermoon Stronghold in Feralas.", objective_fr = "Parlez à Latronicus Moonspear au bastion de Feathermoon en Feralas.",
             start = { kind = "npc", id = 2198, name = "Crier Goodman", name_fr = "Crieur Goodman", areaID = 1519, uiMapID = 1453, x = 56.39, y = 74.09 },
             nextQuest = { id = 7488, name = "Lethtendris's Web", name_fr = "Le filet de Lethtendris" },
+            breadcrumbTargets = { { id = 7488, name = "Lethtendris's Web", name_fr = "Le filet de Lethtendris" } },
         },
         [7562] = {
             id = 7562, name = "Mor'zul Bloodbringer", name_fr = "Mor'zul Bloodbringer", level = 58, requiredLevel = 60, classMask = 256,
             objective = "Speak with Mor'zul Bloodbringer in the Burning Steppes.", objective_fr = "Parler à Mor'zul Bloodbringer dans les Steppes ardentes.",
             start = { kind = "npc", id = 5520, name = "Spackle Thornberry", name_fr = "Spackle Thornberry", areaID = 1519, uiMapID = 1453, x = 39.53, y = 84.53 },
             nextQuest = { id = 7563, name = "Rage of Blood", name_fr = "Rage de sang" },
+            breadcrumbTargets = { { id = 7563, name = "Rage of Blood", name_fr = "Rage de sang" } },
         },
         [7794] = {
             id = 7794, name = "A Donation of Mageweave", name_fr = "Un don de tisse-mage", level = 60, requiredLevel = 40, raceMask = 4294967373,
@@ -19601,6 +19723,7 @@ FQJ.Zones.zone_1519 = {
             id = 8897, name = "Dearest Colara,", name_fr = "Très chère Colara,", level = 60, requiredLevel = 1, raceMask = 4294967373,
             objective = "Deliver Lieutenant Heldric's Carefully Penned Note to Colara Dean outside the bank in Stormwind.", objective_fr = "Apporter la Note soigneusement calligraphiée du lieutenant Heldric à Colara Dean, devant la banque de Stormwind.",
             start = { kind = "npc", id = 16005, name = "Lieutenant Jocryn Heldric", name_fr = "Lieutenant Jocryn Heldric", areaID = 1519, uiMapID = 1453, x = 63.83, y = 70.55 },
+            breadcrumbTargets = { { id = 8903, name = "Dangerous Love", name_fr = "Les périls de l'amour" } },
         },
         [7637] = {
             id = 7637, name = "Emphasis on Sacrifice", name_fr = "L'accent sur le sacrifice", level = 60, requiredLevel = 60, raceMask = 5, classMask = 2,
@@ -19661,6 +19784,7 @@ FQJ.Zones.zone_1519 = {
             objective = "Speak with Mayara Brightwing in the Burning Steppes.", objective_fr = "Parler à Mayara Brightwing, dans les Steppes Ardentes.",
             start = { kind = "npc", id = 2285, name = "Count Remington Ridgewell", name_fr = "Comte Remington Ridgewell", areaID = 1519, uiMapID = 1453, x = 76.94, y = 47.83 },
             nextQuest = { id = 4764, name = "Doomrigger's Clasp", name_fr = "Le fermoir de Doomrigger" },
+            breadcrumbTargets = { { id = 4764, name = "Doomrigger's Clasp", name_fr = "Le fermoir de Doomrigger" } },
         },
         [9025] = {
             id = 9025, name = "Morgan's Discovery", name_fr = "La découverte de Morgan", level = 60, requiredLevel = 1, raceMask = 4294967373,
@@ -19749,18 +19873,21 @@ FQJ.Zones.zone_1519 = {
             objective = "Talk to the Lunar Festival Harbinger in the Mystic Ward of Ironforge. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la messagère de la Fête lunaire à la Garde mystique d’Ironforge. Vous pouvez aussi parler aux messagères de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15892, name = "Lunar Festival Emissary", name_fr = "Emissaire de la fête lunaire", areaID = 1519, uiMapID = 1453, x = 37.12, y = 64.71 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [8871] = {
             id = 8871, name = "The Lunar Festival", name_fr = "La fête lunaire", level = 60, requiredLevel = 1, raceMask = 4294967373,
             objective = "Talk to the Lunar Festival Harbinger in the Park District in Stormwind. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la messagère de la Fête lunaire au Parc de Stormwind. Vous pouvez aussi parler aux messagères de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15892, name = "Lunar Festival Emissary", name_fr = "Emissaire de la fête lunaire", areaID = 1519, uiMapID = 1453, x = 37.12, y = 64.71 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [8872] = {
             id = 8872, name = "The Lunar Festival", name_fr = "La fête lunaire", level = 60, requiredLevel = 1, raceMask = 4294967373,
             objective = "Talk to the Lunar Festival Harbinger at the Cenarion Enclave in Darnassus. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la messagère de la Fête lunaire à l'Enclave cénarienne de Darnassus. Vous pouvez aussi parler aux messagères de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15892, name = "Lunar Festival Emissary", name_fr = "Emissaire de la fête lunaire", areaID = 1519, uiMapID = 1453, x = 37.12, y = 64.71 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [9028] = {
             id = 9028, name = "The Source Revealed", name_fr = "La source est découverte !", level = 60, requiredLevel = 1, raceMask = 4294967373,
@@ -19822,6 +19949,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Find Kranal Fiss in the Barrens.", objective_fr = "Trouver Kranal Fiss dans les Tarides.",
             start = { kind = "npc", id = 5892, name = "Searn Firewarder", name_fr = "Searn Firewarder", areaID = 1637, uiMapID = 1454, x = 37.96, y = 37.73 },
             nextQuest = { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" },
+            breadcrumbTargets = { { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" } },
         },
         [5652] = {
             id = 5652, name = "Hex of Weakness", name_fr = "Le maléfice de faiblesse", level = 10, requiredLevel = 10, raceMask = 128, classMask = 16,
@@ -19838,18 +19966,21 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak with Un'thuwa.", objective_fr = "Aller voir Un'thuwa.",
             start = { kind = "npc", id = 7311, name = "Uthel'nay", name_fr = "Uthel'nay", areaID = 1637, uiMapID = 1454, x = 39.16, y = 86.27 },
             nextQuest = { id = 1884, name = "Ju-Ju Heaps", name_fr = "Les Tas de Ju-Ju" },
+            breadcrumbTargets = { { id = 1884, name = "Ju-Ju Heaps", name_fr = "Les Tas de Ju-Ju" } },
         },
         [6069] = {
             id = 6069, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 130, classMask = 4,
             objective = "Speak with Thotar at Razor Hill.", objective_fr = "Parler à Thotar, à Tranchecolline.",
             start = { kind = "npc", id = 3407, name = "Sian'dur", name_fr = "Sian'dur", areaID = 1637, uiMapID = 1454, x = 67.96, y = 17.8 },
             nextQuest = { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [6070] = {
             id = 6070, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 130, classMask = 4,
             objective = "Speak with Thotar at Razor Hill.", objective_fr = "Parler à Thotar, à Tranchecolline.",
             start = { kind = "npc", id = 3407, name = "Sian'dur", name_fr = "Sian'dur", areaID = 1637, uiMapID = 1454, x = 67.96, y = 17.8 },
             nextQuest = { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6062, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [5662] = {
             id = 5662, name = "Touch of Weakness", name_fr = "Toucher de faiblesse", level = 10, requiredLevel = 10, raceMask = 16, classMask = 16,
@@ -19908,6 +20039,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak with Anastasia Hartwell.", objective_fr = "Aller voir Anastasia Hartwell.",
             start = { kind = "npc", id = 7311, name = "Uthel'nay", name_fr = "Uthel'nay", areaID = 1637, uiMapID = 1454, x = 39.16, y = 86.27 },
             nextQuest = { id = 1960, name = "Investigate the Alchemist Shop", name_fr = "Enquêter dans le magasin de l'Alchimiste" },
+            breadcrumbTargets = { { id = 1960, name = "Investigate the Alchemist Shop", name_fr = "Enquêter dans le magasin de l'Alchimiste" } },
         },
         [5728] = {
             id = 5728, name = "Hidden Enemies", name_fr = "Ennemis cachés", level = 16, requiredLevel = 9, raceMask = 8589934770,
@@ -19959,6 +20091,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Find Islen Waterseer in the Barrens.", objective_fr = "Trouver Islen Waterseer dans les Tarides.",
             start = { kind = "npc", id = 5892, name = "Searn Firewarder", name_fr = "Searn Firewarder", areaID = 1637, uiMapID = 1454, x = 37.96, y = 37.73 },
             nextQuest = { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" },
+            breadcrumbTargets = { { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" } },
         },
         [2458] = {
             id = 2458, name = "Deep Cover", name_fr = "Sous le couvert de la nuit", level = 20, requiredLevel = 20, raceMask = 8589934770, classMask = 8,
@@ -19995,11 +20128,13 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak with Ruga Ragetotem.", objective_fr = "Parler à Ruga Ragetotem.",
             start = { kind = "npc", id = 3354, name = "Sorek", name_fr = "Sorek", areaID = 1637, uiMapID = 1454, x = 80.39, y = 32.38 },
             nextQuest = { id = 1824, name = "Trial at the Field of Giants", name_fr = "L'épreuve du Champ des géants" },
+            breadcrumbTargets = { { id = 1824, name = "Trial at the Field of Giants", name_fr = "L'épreuve du Champ des géants" } },
         },
         [235] = {
             id = 235, name = "The Ashenvale Hunt", name_fr = "La Chasse d'Ashenvale", level = 20, requiredLevel = 20, raceMask = 8589934770,
             objective = "Speak with Senani Thunderheart at Splintertree Post, Ashenvale.", objective_fr = "Parler à Senani Thunderheart, au Poste de Bois-brisé, à Ashenvale.",
             start = { kind = "npc", id = 10880, name = "Warcaller Gorlach", name_fr = "Gorlach le Hurleguerre", areaID = 1637, uiMapID = 1454, x = 37.56, y = 75.36 },
+            breadcrumbTargets = { { id = 6383, name = "The Ashenvale Hunt", name_fr = "La Chasse d'Ashenvale" } },
         },
         [1513] = {
             id = 1513, name = "The Binding", name_fr = "Le lien", level = 20, requiredLevel = 20, raceMask = 8589934770, classMask = 256,
@@ -20061,12 +20196,14 @@ FQJ.Zones.zone_1637 = {
             id = 2996, name = "Seeking Strahad", name_fr = "À la recherche de Strahad", level = 30, requiredLevel = 30, raceMask = 8589934770, classMask = 256,
             objective = "Speak to Strahad Farsan in Ratchet.", objective_fr = "Parler à Strahad Farsan, à Ratchet.",
             start = { kind = "npc", id = 5875, name = "Gan'rul Bloodeye", name_fr = "Gan'rul Bloodeye", areaID = 1637, uiMapID = 1454, x = 48.25, y = 45.28 },
+            breadcrumbTargets = { { id = 1801, name = "Tome of the Cabal", name_fr = "Tome de la Cabale" } },
         },
         [4737] = {
             id = 4737, name = "In Search of Menara Voidrender", name_fr = "À la recherche de Menara Voidrender", level = 31, requiredLevel = 31, raceMask = 4294967373, classMask = 256,
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 3326, name = "Zevrost", name_fr = "Zevrost", areaID = 1637, uiMapID = 1454, x = 48.47, y = 45.43 },
             nextQuest = { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" },
+            breadcrumbTargets = { { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" } },
         },
         [2751] = {
             id = 2751, name = "Barbaric Battlements", name_fr = "Remparts barbares", level = 32, requiredLevel = 32, raceMask = 8589934770,
@@ -20124,6 +20261,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 3326, name = "Zevrost", name_fr = "Zevrost", areaID = 1637, uiMapID = 1454, x = 48.47, y = 45.43 },
             nextQuest = { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" },
+            breadcrumbTargets = { { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" } },
         },
         [2950] = {
             id = 2950, name = "Nogg's Ring Redo", name_fr = "Nogg améliore l'anneau", level = 35, requiredLevel = 28, raceMask = 8589934770,
@@ -20217,6 +20355,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Belgrom Rockmaul wants you to speak with Rok Orhan in Camp Mojache.", objective_fr = "Comme le veut Belgrom Rockmaul, aller parler à Rok Orhan, à Camp Mojache.",
             start = { kind = "npc", id = 4485, name = "Belgrom Rockmaul", name_fr = "Belgrom Rockmaul", areaID = 1637, uiMapID = 1454, x = 75.23, y = 34.24 },
             nextQuest = { id = 2975, name = "The Ogres of Feralas", name_fr = "Les ogres de Feralas" },
+            breadcrumbTargets = { { id = 2975, name = "The Ogres of Feralas", name_fr = "Les ogres de Feralas" } },
         },
         [2341] = {
             id = 2341, name = "Necklace Recovery, Take 3", name_fr = "Réparer le collier, troisième prise", level = 44, requiredLevel = 40, raceMask = 8589934770,
@@ -20230,17 +20369,20 @@ FQJ.Zones.zone_1637 = {
             objective = "Travel to Hammerfall in the Arathi Highlands and speak with Doctor Gregory Victor about joining the ranks of Horde Trauma. ", objective_fr = "Aller au Trépas-d'Orgrim, dans les hautes-terres d'Arathi, et évoquer avec le docteur Gregory Victor la possibilité de rejoindre les rangs des médecins de la Horde.",
             start = { kind = "npc", id = 3373, name = "Arnok", name_fr = "Arnok", areaID = 1637, uiMapID = 1454, x = 34.18, y = 84.58 },
             nextQuest = { id = 6622, name = "Triage", name_fr = "Triage" },
+            breadcrumbTargets = { { id = 6622, name = "Triage", name_fr = "Triage" } },
         },
         [6611] = {
             id = 6611, name = "To Gadgetzan You Go!", name_fr = "Vers Gadgetzan vous allez !", level = 45, requiredLevel = 35, raceMask = 8589934770,
             objective = "Travel to Gadgetzan in the Tanaris desert and speak with Dirge Quikcleave about advancing your cooking career.", objective_fr = "Aller à Gadgetzan, dans le Désert de Tanaris, et parler de votre carrière de cuisinier à Dirge Quikcleave.",
             start = { kind = "npc", id = 3399, name = "Zamja", name_fr = "Zamja", areaID = 1637, uiMapID = 1454, x = 57.4, y = 53.96 },
             nextQuest = { id = 6610, name = "Clamlette Surprise", name_fr = "Surprise de palourdes" },
+            breadcrumbTargets = { { id = 6610, name = "Clamlette Surprise", name_fr = "Surprise de palourdes" } },
         },
         [6608] = {
             id = 6608, name = "You Too Good.", name_fr = "Vous êtes trop bon", level = 45, requiredLevel = 35, raceMask = 8589934770,
             objective = "You think Lumak is trying to tell you that he can no longer help you improve your fishing skill. You may want to try to find his friend, Nat Pagle, a human fishing off one of the islands south of Theramore (at least that's what you think Lumak said).", objective_fr = "Vous pensez que Lumak essaie de vous dire qu’il ne peut plus vous aider à améliorer votre compétence de pêche. Vous devriez essayer de vous adresser maintenant à son ami, Nat Pagle, un pêcheur humain des îles au sud de Theramore (c’est du moins ce que vous croyez comprendre du discours de Lumak).",
             start = { kind = "npc", id = 3332, name = "Lumak", name_fr = "Lumak", areaID = 1637, uiMapID = 1454, x = 69.8, y = 29.21 },
+            breadcrumbTargets = { { id = 6607, name = "Nat Pagle, Angler Extreme", name_fr = "Nat Pagle, pêcheur de l'extrême" } },
         },
         [81] = {
             id = 81, name = "Ripple Delivery", name_fr = "La livraison de Houle", level = 48, requiredLevel = 42, raceMask = 8589934770,
@@ -20271,12 +20413,14 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak with Arch Druid Hamuul Runetotem in Thunder Bluff.", objective_fr = "Parler à l'archidruide Hamuul Runetotem à Thunder Bluff.",
             start = { kind = "npc", id = 6929, name = "Innkeeper Gryshka", name_fr = "Gryshka l'aubergiste", areaID = 1637, uiMapID = 1454, x = 54.1, y = 68.41 },
             nextQuest = { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [8233] = {
             id = 8233, name = "A Simple Request", name_fr = "Une requête toute simple", level = 52, requiredLevel = 50, classMask = 8,
             objective = "Speak with Lord Jorach Ravenholdt in Ravenholdt Manor.", objective_fr = "Parlez au seigneur Jorach Ravenholdt, au manoir de Ravenholdt.",
             start = { kind = "npc", id = 3328, name = "Ormok", name_fr = "Ormok", areaID = 1637, uiMapID = 1454, x = 43.9, y = 54.63 },
             nextQuest = { id = 8234, name = "Sealed Azure Bag", name_fr = "Sac azur scellé" },
+            breadcrumbTargets = { { id = 8234, name = "Sealed Azure Bag", name_fr = "Sac azur scellé" } },
         },
         [4300] = {
             id = 4300, name = "Bone-Bladed Weapons", name_fr = "Les armes aux lames d'os", level = 52, requiredLevel = 48, raceMask = 8589934770,
@@ -20322,6 +20466,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Talk to Windcaller Proudhorn at Cenarion Hold in Silithus.", objective_fr = "Parler à l'imploratrice céleste Proudhorn au Fort cénarien, en Silithus.",
             start = { kind = "npc", id = 15188, name = "Cenarion Emissary Blackhoof", name_fr = "Emissaire cénarien Blackhoof", areaID = 1637, uiMapID = 1454, x = 47.64, y = 65.76 },
             nextQuest = { id = 8280, name = "Securing the Supply Lines", name_fr = "Sécuriser les lignes d'approvisionnement" },
+            breadcrumbTargets = { { id = 8280, name = "Securing the Supply Lines", name_fr = "Sécuriser les lignes d'approvisionnement" } },
         },
         [1018] = {
             id = 1018, name = "The New Frontier", name_fr = "La nouvelle frontière", level = 55, requiredLevel = 54, raceMask = 8589934770,
@@ -20348,6 +20493,7 @@ FQJ.Zones.zone_1637 = {
             objective = "Speak with Talo Thornhoof at Camp Mojache in Feralas.", objective_fr = "Parlez à Talo Thornhoof au Camp Mojache, en Feralas.",
             start = { kind = "npc", id = 10880, name = "Warcaller Gorlach", name_fr = "Gorlach le Hurleguerre", areaID = 1637, uiMapID = 1454, x = 37.56, y = 75.36 },
             nextQuest = { id = 7489, name = "Lethtendris's Web", name_fr = "Le filet de Lethtendris" },
+            breadcrumbTargets = { { id = 7489, name = "Lethtendris's Web", name_fr = "Le filet de Lethtendris" } },
         },
         [4003] = {
             id = 4003, name = "The Royal Rescue", name_fr = "Un sauvetage royal", level = 59, requiredLevel = 48, raceMask = 8589934770,
@@ -20599,6 +20745,7 @@ FQJ.Zones.zone_1637 = {
             id = 6961, name = "Great-father Winter is Here!", name_fr = "Grand-père Hiver est ici !", level = 60, requiredLevel = 10, raceMask = 8589934770,
             objective = "Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Orgrimmar.", objective_fr = "Allez voir Grand-père Hiver. Il se trouve près des Gourmandises Fumebois à Orgrimmar.",
             start = { kind = "npc", id = 13418, name = "Kaymard Copperpinch", name_fr = "Kaymard Copperpinch", areaID = 1637, uiMapID = 1454, x = 53.33, y = 66.49 },
+            breadcrumbTargets = { { id = 6962, name = "Treats for Great-father Winter", name_fr = "Des friandises pour Grand-père Hiver" } },
         },
         [8312] = {
             id = 8312, name = "Hallow's End Treats for Spoops!", name_fr = "Des bonbons de la Sanssaint pour Spoops !", level = 60, requiredLevel = 10, raceMask = 8589934770,
@@ -21144,12 +21291,14 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak with Grif Wildheart in Kharanos.", objective_fr = "Parler à Grif Wildheart, à Kharanos.",
             start = { kind = "npc", id = 5117, name = "Regnus Thundergranite", name_fr = "Regnus Thundergranite", areaID = 1537, uiMapID = 1455, x = 69.87, y = 82.9 },
             nextQuest = { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6064, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [6721] = {
             id = 6721, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 8, classMask = 4,
             objective = "Speak with Dazalar in Dolanaar.", objective_fr = "Parler à Dazalar, à Dolanaar.",
             start = { kind = "npc", id = 5117, name = "Regnus Thundergranite", name_fr = "Regnus Thundergranite", areaID = 1537, uiMapID = 1455, x = 69.87, y = 82.9 },
             nextQuest = { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [1715] = {
             id = 1715, name = "The Slaughtered Lamb", name_fr = "L'Agneau assassiné", level = 10, requiredLevel = 10, raceMask = 4294967373, classMask = 256,
@@ -21169,6 +21318,7 @@ FQJ.Zones.zone_1537 = {
             start = { kind = "npc", id = 6114, name = "Muren Stormpike", name_fr = "Muren Stormpike", areaID = 1537, uiMapID = 1455, x = 70.77, y = 90.27 },
             prerequisitesAny = { { id = 1678, name = "Vejrek", name_fr = "Vejrek" } },
             nextQuest = { id = 1681, name = "Ironband's Compound", name_fr = "Base d'Ironband" },
+            breadcrumbTargets = { { id = 1681, name = "Ironband's Compound", name_fr = "Base d'Ironband" } },
         },
         [1678] = {
             id = 1678, name = "Vejrek", name_fr = "Vejrek", level = 11, requiredLevel = 10, raceMask = 4294967373, classMask = 1,
@@ -21205,12 +21355,14 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak to Tiza Battleforge in Ironforge", objective_fr = "Parler à Tiza Battleforge, à Ironforge.",
             start = { kind = "npc", id = 5149, name = "Brandur Ironhammer", name_fr = "Brandur Ironhammer", areaID = 1537, uiMapID = 1455, x = 23.13, y = 6.14 },
             nextQuest = { id = 1645, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" },
+            breadcrumbTargets = { { id = 1646, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" } },
         },
         [3681] = {
             id = 3681, name = "Tome of Divinity", name_fr = "Le Tome de divinité", level = 12, requiredLevel = 12, raceMask = 1, classMask = 2,
             objective = "Speak with Duthorian Rall in Stormwind.", objective_fr = "Parler à Duthorian Rall à Stormwind.",
             start = { kind = "npc", id = 5149, name = "Brandur Ironhammer", name_fr = "Brandur Ironhammer", areaID = 1537, uiMapID = 1455, x = 23.13, y = 6.14 },
             nextQuest = { id = 1641, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" },
+            breadcrumbTargets = { { id = 1642, name = "The Tome of Divinity", name_fr = "Le Tome de divinité" } },
         },
         [1648] = {
             id = 1648, name = "The Tome of Divinity", name_fr = "Le Tome de divinité", level = 13, requiredLevel = 12, raceMask = 4, classMask = 2,
@@ -21251,18 +21403,21 @@ FQJ.Zones.zone_1537 = {
             objective = "Find Bingles Blastenheimer in Loch Modan.", objective_fr = "Trouver Bingles Blastenheimer, au Loch Modan.",
             start = { kind = "npc", id = 6569, name = "Gnoarn", name_fr = "Gnoarn", areaID = 1537, uiMapID = 1455, x = 69.18, y = 50.55 },
             nextQuest = { id = 2038, name = "Bingles' Missing Supplies", name_fr = "Les fournitures perdues de Bingles" },
+            breadcrumbTargets = { { id = 2038, name = "Bingles' Missing Supplies", name_fr = "Les fournitures perdues de Bingles" } },
         },
         [1919] = {
             id = 1919, name = "Report to Jennea", name_fr = "Rendre compte à Jennea", level = 15, requiredLevel = 15, raceMask = 65, classMask = 128,
             objective = "Speak with Jennea Cannon in Stormwind.", objective_fr = "Parler à Jennea Cannon à Stormwind.",
             start = { kind = "npc", id = 7312, name = "Dink", name_fr = "Dink", areaID = 1537, uiMapID = 1455, x = 27.16, y = 8.57 },
             nextQuest = { id = 1920, name = "Investigate the Blue Recluse", name_fr = "Trouver le Solitaire bleu" },
+            breadcrumbTargets = { { id = 1920, name = "Investigate the Blue Recluse", name_fr = "Trouver le Solitaire bleu" } },
         },
         [2041] = {
             id = 2041, name = "Speak with Shoni", name_fr = "Allez voir Shoni", level = 15, requiredLevel = 15, raceMask = 4294967373,
             objective = "Speak with Shoni the Shilent in Stormwind.", objective_fr = "Aller voir Shoni la Silencieuse à Stormwind.",
             start = { kind = "npc", id = 6569, name = "Gnoarn", name_fr = "Gnoarn", areaID = 1537, uiMapID = 1455, x = 69.18, y = 50.55 },
             nextQuest = { id = 2040, name = "Underground Assault", name_fr = "Assaut souterrain" },
+            breadcrumbTargets = { { id = 2040, name = "Underground Assault", name_fr = "Assaut souterrain" } },
         },
         [1618] = {
             id = 1618, name = "Gearing Redridge", name_fr = "Le rééquipement des Carmines", level = 16, requiredLevel = 1, raceMask = 4294967373,
@@ -21329,6 +21484,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak with Ozzie Togglevolt in Kharanos.", objective_fr = "Parler à Ozzie Togglevolt à Kharanos.",
             start = { kind = "npc", id = 6569, name = "Gnoarn", name_fr = "Gnoarn", areaID = 1537, uiMapID = 1455, x = 69.18, y = 50.55 },
             nextQuest = { id = 2926, name = "Gnogaine", name_fr = "Gnogaine" },
+            breadcrumbTargets = { { id = 2926, name = "Gnogaine", name_fr = "Gnogaine" } },
         },
         [1708] = {
             id = 1708, name = "Iron Coral", name_fr = "Le corail de fer", level = 29, requiredLevel = 20, raceMask = 4294967373, classMask = 1,
@@ -21408,6 +21564,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 5172, name = "Briarthorn", name_fr = "Eglantine", areaID = 1537, uiMapID = 1455, x = 50.35, y = 5.66 },
             nextQuest = { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" },
+            breadcrumbTargets = { { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" } },
         },
         [1453] = {
             id = 1453, name = "Reclaimers' Business in Desolace", name_fr = "Les affaires de Récupérateurs SA en Désolace", level = 33, requiredLevel = 30, raceMask = 4294967373,
@@ -21426,6 +21583,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 5172, name = "Briarthorn", name_fr = "Eglantine", areaID = 1537, uiMapID = 1455, x = 50.35, y = 5.66 },
             nextQuest = { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" },
+            breadcrumbTargets = { { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" } },
         },
         [2929] = {
             id = 2929, name = "The Grand Betrayal", name_fr = "La grande trahison", level = 35, requiredLevel = 25, raceMask = 4294967373,
@@ -21438,6 +21596,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak with Prospector Ironband at Ironband's Excavation Site in Loch Modan.", objective_fr = "Parler au Prospecteur Ironband, sur le Site de fouilles de Loch Modan.",
             start = { kind = "npc", id = 1356, name = "Prospector Stormpike", name_fr = "Prospecteur Stormpike", areaID = 1537, uiMapID = 1455, x = 74.64, y = 11.74 },
             nextQuest = { id = 738, name = "Find Agmond", name_fr = "Trouver Agmond" },
+            breadcrumbTargets = { { id = 738, name = "Find Agmond", name_fr = "Trouver Agmond" } },
         },
         [1050] = {
             id = 1050, name = "Mythology of the Titans", name_fr = "Mythologie des Titans", level = 38, requiredLevel = 28, raceMask = 4294967373,
@@ -21471,11 +21630,13 @@ FQJ.Zones.zone_1537 = {
             objective = "Find Baelog in Uldaman.", objective_fr = "Trouver Baelog dans Uldaman.",
             start = { kind = "npc", id = 1356, name = "Prospector Stormpike", name_fr = "Prospecteur Stormpike", areaID = 1537, uiMapID = 1455, x = 74.64, y = 11.74 },
             nextQuest = { id = 2240, name = "The Hidden Chamber", name_fr = "La Chambre secrète" },
+            breadcrumbTargets = { { id = 2240, name = "The Hidden Chamber", name_fr = "La Chambre secrète" } },
         },
         [4486] = {
             id = 4486, name = "The Tome of Nobility", name_fr = "Le Tome de noblesse", level = 40, requiredLevel = 40, raceMask = 5, classMask = 2,
             objective = "Speak to Duthorian Rall in Stormwind.", objective_fr = "Parler à Duthorian Rall, à Stormwind.",
             start = { kind = "npc", id = 5149, name = "Brandur Ironhammer", name_fr = "Brandur Ironhammer", areaID = 1537, uiMapID = 1455, x = 23.13, y = 6.14 },
+            breadcrumbTargets = { { id = 1661, name = "The Tome of Nobility", name_fr = "Le Tome de noblesse" } },
         },
         [5284] = {
             id = 5284, name = "The Way of the Weaponsmith", name_fr = "La voie du Forgeron d'armes", level = 40, requiredLevel = 40, raceMask = 4294967373,
@@ -21518,17 +21679,20 @@ FQJ.Zones.zone_1537 = {
             objective = "Travel to Theramore in the Dustwallow Marsh and speak with Doctor Gustaf VanHowzen about joining the ranks of Alliance Trauma.", objective_fr = "Aller à Theramore, dans le marécage d'Âprefange, et parler au docteur Gustaf VanHowzen de la possibilité de rejoindre les rangs des médecins de l’Alliance.",
             start = { kind = "npc", id = 5150, name = "Nissa Firestone", name_fr = "Nissa Firestone", areaID = 1537, uiMapID = 1455, x = 55.09, y = 58.26 },
             nextQuest = { id = 6624, name = "Triage", name_fr = "Triage" },
+            breadcrumbTargets = { { id = 6624, name = "Triage", name_fr = "Triage" } },
         },
         [6609] = {
             id = 6609, name = "I Got Nothin' Left!", name_fr = "Il ne me reste rien !", level = 45, requiredLevel = 35, raceMask = 4294967373,
             objective = "Travel to Kalimdor, to the coastal city of Theramore. From there you must search for an island, south of the main town. Nat Pagle awaits your arrival!", objective_fr = "Aller à Kalimdor, dans la ville côtière de Theramore. À partir de là, chercher une île au sud de la ville principale. Nat Pagle vous attend !",
             start = { kind = "npc", id = 5161, name = "Grimnur Stonebrand", name_fr = "Grimnur Stonebrand", areaID = 1537, uiMapID = 1455, x = 48.07, y = 6.91 },
+            breadcrumbTargets = { { id = 6607, name = "Nat Pagle, Angler Extreme", name_fr = "Nat Pagle, pêcheur de l'extrême" } },
         },
         [6612] = {
             id = 6612, name = "I Know A Guy...", name_fr = "Je connais un gars...", level = 45, requiredLevel = 35, raceMask = 4294967373,
             objective = "Travel to Gadgetzan in the Tanaris desert and speak with Dirge Quikcleave about advancing your cooking career. ", objective_fr = "Aller à Gadgetzan, dans le Désert de Tanaris, et parler de votre carrière de cuisinier à Dirge Quikcleave.",
             start = { kind = "npc", id = 5159, name = "Daryl Riknussun", name_fr = "Daryl Riknussun", areaID = 1537, uiMapID = 1455, x = 60.08, y = 36.43 },
             nextQuest = { id = 6610, name = "Clamlette Surprise", name_fr = "Surprise de palourdes" },
+            breadcrumbTargets = { { id = 6610, name = "Clamlette Surprise", name_fr = "Surprise de palourdes" } },
         },
         [1139] = {
             id = 1139, name = "The Lost Tablets of Will", name_fr = "La tablette de volonté", level = 45, requiredLevel = 35, raceMask = 4294967373,
@@ -21591,6 +21755,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.", objective_fr = "Trouver le commandant Ashlam Valorfist. Son camp de base est le Camp du Noroît, au nord des montagnes d'Alterac.",
             start = { kind = "npc", id = 10877, name = "Courier Hammerfall", name_fr = "Messager Hammerfall", areaID = 1537, uiMapID = 1455, x = 55.92, y = 81.39 },
             nextQuest = { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" },
+            breadcrumbTargets = { { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" } },
         },
         [2964] = {
             id = 2964, name = "A Future Task", name_fr = "Travail imminent", level = 50, requiredLevel = 45, raceMask = 4294967373,
@@ -21603,6 +21768,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Speak with Arch Druid Fandral Staghelm in Darnassus.", objective_fr = "Parler à l'archidruide Fandral Staghelm à Darnassus.",
             start = { kind = "npc", id = 5111, name = "Innkeeper Firebrew", name_fr = "Firebrew l'aubergiste", areaID = 1537, uiMapID = 1455, x = 18.15, y = 51.45 },
             nextQuest = { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [2963] = {
             id = 2963, name = "Portents of Uldum", name_fr = "Prodiges d'Uldum", level = 50, requiredLevel = 45, raceMask = 4294967373,
@@ -21701,6 +21867,7 @@ FQJ.Zones.zone_1537 = {
             objective = "Talk to Windcaller Proudhorn at Cenarion Hold in Silithus.", objective_fr = "Parler à l'imploratrice céleste Proudhorn au Fort cénarien, en Silithus.",
             start = { kind = "npc", id = 15187, name = "Cenarion Emissary Jademoon", name_fr = "Emissaire cénarienne Jademoon", areaID = 1537, uiMapID = 1455, x = 58.54, y = 47.32 },
             nextQuest = { id = 8280, name = "Securing the Supply Lines", name_fr = "Sécuriser les lignes d'approvisionnement" },
+            breadcrumbTargets = { { id = 8280, name = "Securing the Supply Lines", name_fr = "Sécuriser les lignes d'approvisionnement" } },
         },
         [1019] = {
             id = 1019, name = "The New Frontier", name_fr = "La nouvelle frontière", level = 55, requiredLevel = 54, raceMask = 4294967373,
@@ -21933,6 +22100,7 @@ FQJ.Zones.zone_1537 = {
             id = 8898, name = "Dearest Colara,", name_fr = "Très chère Colara,", level = 60, requiredLevel = 1, raceMask = 4294967373,
             objective = "Deliver the Creased Letter to Colara Dean outside the bank in Stormwind.", objective_fr = "Apporter la Lettre froissée à Colara Dean, devant la banque de Stormwind.",
             start = { kind = "npc", id = 16009, name = "Tormek Stoneriver", name_fr = "Tormek Stoneriver", areaID = 1537, uiMapID = 1455, x = 32.64, y = 66.23 },
+            breadcrumbTargets = { { id = 8903, name = "Dangerous Love", name_fr = "Les périls de l'amour" } },
         },
         [8355] = {
             id = 8355, name = "Incoming Gumdrop", name_fr = "Boule de gomme en approche", level = 60, requiredLevel = 10, raceMask = 4294967373, special = true,
@@ -22405,12 +22573,14 @@ FQJ.Zones.zone_1638 = {
             objective = "Find Kranal Fiss in the Barrens.", objective_fr = "Trouver Kranal Fiss dans les Tarides.",
             start = { kind = "npc", id = 3032, name = "Beram Skychaser", name_fr = "Beram Skychaser", areaID = 1638, uiMapID = 1456, x = 21.99, y = 18.8 },
             nextQuest = { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" },
+            breadcrumbTargets = { { id = 1524, name = "Call of Fire", name_fr = "L'appel du feu" } },
         },
         [5928] = {
             id = 5928, name = "Heeding the Call", name_fr = "Écouter l'appel", level = 10, requiredLevel = 10, raceMask = 32, classMask = 1024,
             objective = "Speak with Turak Runetotem on the Elder Rise of Thunder Bluff.", objective_fr = "Parler à Turak Runetotem, sur la Cime des Anciens de Thunder Bluff.",
             start = { kind = "npc", id = 6746, name = "Innkeeper Pala", name_fr = "Pala l'aubergiste", areaID = 1638, uiMapID = 1456, x = 45.81, y = 64.71 },
             nextQuest = { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5922, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [9264] = {
             id = 9264, name = "Investigate the Scourge of Thunder Bluff", name_fr = "Enquêter au sujet du Fléau à Thunder Bluff", level = 10, requiredLevel = 1, special = true,
@@ -22435,6 +22605,7 @@ FQJ.Zones.zone_1638 = {
             objective = "Speak with Yaw Sharpmane in Bloodhoof Village.", objective_fr = "Parler à Yaw Sharpmane, au village Bloodhoof.",
             start = { kind = "npc", id = 3038, name = "Kary Thunderhorn", name_fr = "Kary Thunderhorn", areaID = 1638, uiMapID = 1456, x = 58.49, y = 88.33 },
             nextQuest = { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6061, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [5661] = {
             id = 5661, name = "Touch of Weakness", name_fr = "Toucher de faiblesse", level = 10, requiredLevel = 10, raceMask = 16, classMask = 16,
@@ -22507,6 +22678,7 @@ FQJ.Zones.zone_1638 = {
             objective = "Find Islen Waterseer in the Barrens.", objective_fr = "Trouver Islen Waterseer dans les Tarides.",
             start = { kind = "npc", id = 5906, name = "Xanis Flameweaver", name_fr = "Xanis Flameweaver", areaID = 1638, uiMapID = 1456, x = 25.16, y = 20.51 },
             nextQuest = { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" },
+            breadcrumbTargets = { { id = 1530, name = "Call of Water", name_fr = "L'appel de l'eau" } },
         },
         [5646] = {
             id = 5646, name = "Devouring Plague", name_fr = "Peste dévorante", level = 20, requiredLevel = 20, raceMask = 16, classMask = 16,
@@ -22522,6 +22694,7 @@ FQJ.Zones.zone_1638 = {
             id = 742, name = "The Ashenvale Hunt", name_fr = "La Chasse d'Ashenvale", level = 20, requiredLevel = 20, raceMask = 8589934770,
             objective = "Speak with Senani Thunderheart at Splintertree Post, Ashenvale.", objective_fr = "Parler à Senani Thunderheart, au Poste de Bois-brisé, à Ashenvale.",
             start = { kind = "npc", id = 10881, name = "Bluff Runner Windstrider", name_fr = "Messager de Thunder Bluff Windstrider", areaID = 1638, uiMapID = 1456, x = 44.33, y = 58.76 },
+            breadcrumbTargets = { { id = 6383, name = "The Ashenvale Hunt", name_fr = "La Chasse d'Ashenvale" } },
         },
         [914] = {
             id = 914, name = "Leaders of the Fang", name_fr = "Les druides du Croc", level = 22, requiredLevel = 11, raceMask = 8589934770,
@@ -22591,6 +22764,7 @@ FQJ.Zones.zone_1638 = {
             objective = "Speak with Melor Stonehoof in Thunder Bluff.", objective_fr = "Parler à Melor Stonehoof à Thunder Bluff.",
             start = { kind = "npc", id = 3387, name = "Jorn Skyseer", name_fr = "Jorn Skyseer", areaID = 17, uiMapID = 1413, x = 44.86, y = 59.14 },
             nextQuest = { id = 1131, name = "Steelsnap", name_fr = "Broie-l'acier" },
+            breadcrumbTargets = { { id = 1131, name = "Steelsnap", name_fr = "Broie-l'acier" } },
         },
         [1131] = {
             id = 1131, name = "Steelsnap", name_fr = "Broie-l'acier", level = 30, requiredLevel = 20, raceMask = 8589934770,
@@ -22628,6 +22802,7 @@ FQJ.Zones.zone_1638 = {
             objective = "Speak with Tabetha in Dustwallow Marsh.", objective_fr = "Parler à Tabetha dans le marécage d'Âprefange.",
             start = { kind = "npc", id = 3048, name = "Ursyn Ghull", name_fr = "Ursyn Ghull", areaID = 1638, uiMapID = 1456, x = 25.7, y = 14.19 },
             nextQuest = { id = 2846, name = "Tiara of the Deep", name_fr = "La tiare des abysses" },
+            breadcrumbTargets = { { id = 2846, name = "Tiara of the Deep", name_fr = "La tiare des abysses" } },
         },
         [2440] = {
             id = 2440, name = "The Platinum Discs", name_fr = "Les Disques de platine", level = 47, requiredLevel = 40, raceMask = 8589934770,
@@ -22647,12 +22822,14 @@ FQJ.Zones.zone_1638 = {
             objective = "Speak with the Fallen Hero of the Horde at the entrance to the Blasted Lands.", objective_fr = "Parlez au Héros de la Horde tombé au combat, à l'entrée des Terres Foudroyées.",
             start = { kind = "npc", id = 3041, name = "Torm Ragetotem", name_fr = "Torm Ragetotem", areaID = 1638, uiMapID = 1456, x = 57.24, y = 87.37 },
             nextQuest = { id = 8423, name = "Warrior Kinship", name_fr = "Fraternité entre guerriers" },
+            breadcrumbTargets = { { id = 8423, name = "Warrior Kinship", name_fr = "Fraternité entre guerriers" } },
         },
         [3762] = {
             id = 3762, name = "Assisting Arch Druid Runetotem", name_fr = "L'aide à l'archidruide Runetotem", level = 50, requiredLevel = 47, raceMask = 8589934770,
             objective = "Speak with Arch Druid Hamuul Runetotem in Thunder Bluff.", objective_fr = "Parler à l'archidruide Hamuul Runetotem à Thunder Bluff.",
             start = { kind = "npc", id = 6746, name = "Innkeeper Pala", name_fr = "Pala l'aubergiste", areaID = 1638, uiMapID = 1456, x = 45.81, y = 64.71 },
             nextQuest = { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [3782] = {
             id = 3782, name = "Morrowgrain Research", name_fr = "La recherche sur la Fibre d'aurore", level = 50, requiredLevel = 47, raceMask = 8589934770,
@@ -22710,6 +22887,7 @@ FQJ.Zones.zone_1638 = {
             objective = "Speak with Torwa Pathfinder in Un'Goro Crater.", objective_fr = "Parler à Torwa Pathfinder au cratère d'Un'goro.",
             start = { kind = "npc", id = 3033, name = "Turak Runetotem", name_fr = "Turak Runetotem", areaID = 1638, uiMapID = 1456, x = 76.48, y = 27.22 },
             nextQuest = { id = 9052, name = "Bloodpetal Poison", name_fr = "Le poison de Pétale-de-sang" },
+            breadcrumbTargets = { { id = 9052, name = "Bloodpetal Poison", name_fr = "Le poison de Pétale-de-sang" } },
         },
         [3804] = {
             id = 3804, name = "Morrowgrain to Thunder Bluff", name_fr = "Des Fibres d'aurore pour Thunder Bluff", level = 55, requiredLevel = 47, raceMask = 8589934770, special = true,
@@ -22820,12 +22998,14 @@ FQJ.Zones.zone_1657 = {
             objective = "Speak with Mathrengyl Bearwalker in the Cenarion Enclave, Darnassus.", objective_fr = "Parler à Mathrengyl Bearwalker, dans l’Enclave cénarienne, à Darnassus.",
             start = { kind = "npc", id = 4219, name = "Fylerian Nightwing", name_fr = "Fylerian Nightwing", areaID = 1657, uiMapID = 1457, x = 33.51, y = 8.35 },
             nextQuest = { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [5925] = {
             id = 5925, name = "Heeding the Call", name_fr = "Écouter l'appel", level = 10, requiredLevel = 10, raceMask = 8, classMask = 1024,
             objective = "Speak with Mathrengyl Bearwalker in the Cenarion Enclave, Darnassus.", objective_fr = "Parler à Mathrengyl Bearwalker, dans l’Enclave cénarienne, à Darnassus.",
             start = { kind = "npc", id = 4218, name = "Denatharion", name_fr = "Denatharion", areaID = 1657, uiMapID = 1457, x = 34.77, y = 7.37 },
             nextQuest = { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" },
+            breadcrumbTargets = { { id = 5921, name = "Moonglade", name_fr = "Reflet-de-Lune" } },
         },
         [9262] = {
             id = 9262, name = "Investigate the Scourge of Darnassus", name_fr = "Enquêter au sujet du Fléau à Darnassus", level = 10, requiredLevel = 1, special = true,
@@ -22843,6 +23023,7 @@ FQJ.Zones.zone_1657 = {
             objective = "Speak with Nessa Shadowsong.", objective_fr = "Parler à Nessa Shadowsong.",
             start = { kind = "npc", id = 4241, name = "Mydrannul", name_fr = "Mydrannul", areaID = 1657, uiMapID = 1457, x = 70.68, y = 45.38 },
             nextQuest = { id = 6341, name = "The Bounty of Teldrassil", name_fr = "Le don de Teldrassil" },
+            breadcrumbTargets = { { id = 6341, name = "The Bounty of Teldrassil", name_fr = "Le don de Teldrassil" } },
         },
         [1692] = {
             id = 1692, name = "Smith Mathiel", name_fr = "Forgeron Mathiel", level = 10, requiredLevel = 10, raceMask = 4294967373, classMask = 1,
@@ -22860,12 +23041,14 @@ FQJ.Zones.zone_1657 = {
             objective = "Speak with Dazalar in Dolanaar.", objective_fr = "Parler à Dazalar, à Dolanaar.",
             start = { kind = "npc", id = 4146, name = "Jocaste", name_fr = "Jocaste", areaID = 1657, uiMapID = 1457, x = 40.38, y = 8.55 },
             nextQuest = { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [6073] = {
             id = 6073, name = "The Hunter's Path", name_fr = "La voie du chasseur", level = 10, requiredLevel = 10, raceMask = 8, classMask = 4,
             objective = "Speak with Dazalar in Dolanaar.", objective_fr = "Parler à Dazalar, à Dolanaar.",
             start = { kind = "npc", id = 4205, name = "Dorion", name_fr = "Dorion", areaID = 1657, uiMapID = 1457, x = 42.21, y = 7.27 },
             nextQuest = { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" },
+            breadcrumbTargets = { { id = 6063, name = "Taming the Beast", name_fr = "Dompter la bête" } },
         },
         [1686] = {
             id = 1686, name = "The Shade of Elura", name_fr = "L'Ombre d'Elura", level = 10, requiredLevel = 10, raceMask = 4294967373, classMask = 1,
@@ -22879,6 +23062,7 @@ FQJ.Zones.zone_1657 = {
             objective = "Sister Aquinne wants you to speak with Priestess A'moora in the Temple of the Moon.", objective_fr = "Sœur Aquinne veut que vous parliez à la prêtresse A'moora, au temple de la Lune.",
             start = { kind = "npc", id = 7316, name = "Sister Aquinne", name_fr = "Soeur Aquinne", areaID = 1657, uiMapID = 1457, x = 28.94, y = 45.8 },
             nextQuest = { id = 2518, name = "Tears of the Moon", name_fr = "Les larmes de la Lune" },
+            breadcrumbTargets = { { id = 2518, name = "Tears of the Moon", name_fr = "Les larmes de la Lune" } },
         },
         [1683] = {
             id = 1683, name = "Vorlus Vilehoof", name_fr = "Vorlus Vilehoof", level = 10, requiredLevel = 10, raceMask = 4294967373, classMask = 1,
@@ -22922,6 +23106,7 @@ FQJ.Zones.zone_1657 = {
             objective = "Travel to Auberdine and look for signs of the dwarven excavation team.", objective_fr = "Aller à Auberdine et chercher des indices sur les nains de l'équipe de fouilles.",
             start = { kind = "npc", id = 2912, name = "Chief Archaeologist Greywhisker", name_fr = "Chef archéologue Greywhisker", areaID = 1657, uiMapID = 1457, x = 31.24, y = 84.51 },
             nextQuest = { id = 729, name = "The Absent Minded Prospector", name_fr = "Les absences du Prospecteur" },
+            breadcrumbTargets = { { id = 729, name = "The Absent Minded Prospector", name_fr = "Les absences du Prospecteur" } },
         },
         [27] = {
             id = 27, name = "A Lesson to Learn", name_fr = "Une leçon à apprendre", level = 16, requiredLevel = 16, raceMask = 8, classMask = 1024,
@@ -22956,6 +23141,7 @@ FQJ.Zones.zone_1657 = {
             objective = "Seek out Argent Guard Thaelrid in Blackfathom Deeps.", objective_fr = "Aller chercher le Garde d'argent Thaelrid dans les Profondeurs de Brassenoire.",
             start = { kind = "npc", id = 4786, name = "Dawnwatcher Shaedlass", name_fr = "Veilleur de l'aube Shaedlass", areaID = 1657, uiMapID = 1457, x = 55.36, y = 25.03 },
             nextQuest = { id = 1200, name = "Blackfathom Villainy", name_fr = "L'infamie de Brassenoire" },
+            breadcrumbTargets = { { id = 1200, name = "Blackfathom Villainy", name_fr = "L'infamie de Brassenoire" } },
         },
         [1199] = {
             id = 1199, name = "Twilight Falls", name_fr = "Le crépuscule descend", level = 25, requiredLevel = 20, raceMask = 4294967373,
@@ -22968,6 +23154,7 @@ FQJ.Zones.zone_1657 = {
             objective = "Speak with Klockmort Spannerspan in Ironforge.", objective_fr = "Parler à Klockmort Spannerspan à Ironforge.",
             start = { kind = "npc", id = 6142, name = "Mathiel", name_fr = "Mathiel", areaID = 1657, uiMapID = 1457, x = 59.51, y = 45.38 },
             nextQuest = { id = 2924, name = "Essential Artificials", name_fr = "Les cerveaux mécaniques" },
+            breadcrumbTargets = { { id = 2924, name = "Essential Artificials", name_fr = "Les cerveaux mécaniques" } },
         },
         [1711] = {
             id = 1711, name = "Mathiel's Armor", name_fr = "L'armure de Mathiel", level = 30, requiredLevel = 20, raceMask = 4294967373, classMask = 1,
@@ -22986,12 +23173,14 @@ FQJ.Zones.zone_1657 = {
             objective = "Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.", objective_fr = "Trouver le commandant Ashlam Valorfist. Il s'est établi au Camp du Noroît, au nord des montagnes d'Alterac.",
             start = { kind = "npc", id = 10878, name = "Herald Moonstalker", name_fr = "Héraut Moonstalker", areaID = 1657, uiMapID = 1457, x = 47.81, y = 81.97 },
             nextQuest = { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" },
+            breadcrumbTargets = { { id = 5092, name = "Clear the Way", name_fr = "Nettoyer le passage" } },
         },
         [3763] = {
             id = 3763, name = "Assisting Arch Druid Staghelm", name_fr = "L'aide à l'archidruide Staghelm", level = 50, requiredLevel = 47, raceMask = 4294967373,
             objective = "Speak with Arch Druid Fandral Staghelm in Darnassus.", objective_fr = "Parler à l'archidruide Fandral Staghelm à Darnassus.",
             start = { kind = "npc", id = 6735, name = "Innkeeper Saelienne", name_fr = "Saelienne l'aubergiste", areaID = 1657, uiMapID = 1457, x = 67.42, y = 15.65 },
             nextQuest = { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3764, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [3781] = {
             id = 3781, name = "Morrowgrain Research", name_fr = "La recherche sur la Fibre d'aurore", level = 50, requiredLevel = 47, raceMask = 4294967373,
@@ -23089,6 +23278,7 @@ FQJ.Zones.zone_1657 = {
             id = 8899, name = "Dearest Colara,", name_fr = "Très chère Colara,", level = 60, requiredLevel = 1, raceMask = 4294967373,
             objective = "Deliver the Immaculate Letter to Colara Dean outside the bank in Stormwind.", objective_fr = "Apporter la Lettre immaculée à Colara Dean, devant la banque à Stormwind.",
             start = { kind = "npc", id = 16001, name = "Aldris Fourclouds", name_fr = "Aldris Fourclouds", areaID = 1657, uiMapID = 1457, x = 41.95, y = 42.34 },
+            breadcrumbTargets = { { id = 8903, name = "Dangerous Love", name_fr = "Les périls de l'amour" } },
         },
         [8836] = {
             id = 8836, name = "One Commendation Signet", name_fr = "Une chevalière de mérite", level = 60, requiredLevel = 1, raceMask = 4294967373, special = true,
@@ -23272,6 +23462,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak with Deino.", objective_fr = "Aller voir Deino.",
             start = { kind = "npc", id = 4568, name = "Anastasia Hartwell", name_fr = "Anastasia Hartwell", areaID = 1497, uiMapID = 1458, x = 85.14, y = 10.03 },
             nextQuest = { id = 1944, name = "Waters of Xavian", name_fr = "Les Eaux de Xavian" },
+            breadcrumbTargets = { { id = 1944, name = "Waters of Xavian", name_fr = "Les Eaux de Xavian" } },
         },
         [1013] = {
             id = 1013, name = "The Book of Ur", name_fr = "Le Livre d'Ur", level = 26, requiredLevel = 16, raceMask = 8589934770,
@@ -23295,6 +23486,7 @@ FQJ.Zones.zone_1497 = {
             id = 3001, name = "Seeking Strahad", name_fr = "À la recherche de Strahad", level = 30, requiredLevel = 30, raceMask = 8589934770, classMask = 256,
             objective = "Find Strahad Farsan in Ratchet.", objective_fr = "Trouver Strahad Farsan, à Ratchet.",
             start = { kind = "npc", id = 5675, name = "Carendin Halgar", name_fr = "Carendin Halgar", areaID = 1497, uiMapID = 1458, x = 85.06, y = 25.99 },
+            breadcrumbTargets = { { id = 1801, name = "Tome of the Cabal", name_fr = "Tome de la Cabale" } },
         },
         [1803] = {
             id = 1803, name = "Tome of the Cabal", name_fr = "Tome de la Cabale", level = 30, requiredLevel = 30, raceMask = 8589934770, classMask = 256,
@@ -23315,6 +23507,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 4563, name = "Kaal Soulreaper", name_fr = "Kaal Soulreaper", areaID = 1497, uiMapID = 1458, x = 86.21, y = 15.93 },
             nextQuest = { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" },
+            breadcrumbTargets = { { id = 1796, name = "Components for the Enchanted Gold Bloodrobe", name_fr = "Les composants de la robe sanglante dorée enchantée" } },
         },
         [1109] = {
             id = 1109, name = "Going, Going, Guano!", name_fr = "Corvée de guano", level = 33, requiredLevel = 30, raceMask = 8589934770,
@@ -23333,6 +23526,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak to Menara Voidrender in the Barrens.", objective_fr = "Parler à Menara Voidrender dans les Tarides.",
             start = { kind = "npc", id = 4563, name = "Kaal Soulreaper", name_fr = "Kaal Soulreaper", areaID = 1497, uiMapID = 1458, x = 86.21, y = 15.93 },
             nextQuest = { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" },
+            breadcrumbTargets = { { id = 1799, name = "Fragments of the Orb of Orahil", name_fr = "Fragments de l'Orbe d'Orahil" } },
         },
         [6521] = {
             id = 6521, name = "An Unholy Alliance", name_fr = "Une alliance impie", level = 36, requiredLevel = 28, raceMask = 8589934770,
@@ -23359,12 +23553,14 @@ FQJ.Zones.zone_1497 = {
             objective = "Report to Melisara at Tarren Mill in the Hillsbrad Foothills.", objective_fr = "Faire un rapport à Melisara à Moulin-de-Tarren dans les Contreforts d'Hillsbrad.",
             start = { kind = "npc", id = 2227, name = "Sharlindra", name_fr = "Sharlindra", areaID = 1497, uiMapID = 1458, x = 57.63, y = 93.8 },
             nextQuest = { id = 518, name = "The Crown of Will", name_fr = "La Couronne de Volonté" },
+            breadcrumbTargets = { { id = 518, name = "The Crown of Will", name_fr = "La Couronne de Volonté" } },
         },
         [1953] = {
             id = 1953, name = "Return to the Marsh", name_fr = "Retourner dans le Marais", level = 40, requiredLevel = 35, classMask = 128,
             objective = "Speak with Tabetha.", objective_fr = "Aller voir Tabetha.",
             start = { kind = "npc", id = 4568, name = "Anastasia Hartwell", name_fr = "Anastasia Hartwell", areaID = 1497, uiMapID = 1458, x = 85.14, y = 10.03 },
             nextQuest = { id = 1954, name = "The Infernal Orb", name_fr = "L'orbe infernal" },
+            breadcrumbTargets = { { id = 1954, name = "The Infernal Orb", name_fr = "L'orbe infernal" } },
         },
         [4489] = {
             id = 4489, name = "Summon Felsteed", name_fr = "Invoquer un Palefroi corrompu", level = 40, requiredLevel = 40, raceMask = 8589934770, classMask = 256,
@@ -23436,6 +23632,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak with Arch Druid Hamuul Runetotem in Thunder Bluff.", objective_fr = "Parler à l'archidruide Hamuul Runetotem à Thunder Bluff.",
             start = { kind = "npc", id = 6741, name = "Innkeeper Norman", name_fr = "Norman l'aubergiste", areaID = 1497, uiMapID = 1458, x = 67.74, y = 37.89 },
             nextQuest = { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" },
+            breadcrumbTargets = { { id = 3761, name = "Un'Goro Soil", name_fr = "La terre d'Un'Goro" } },
         },
         [4293] = {
             id = 4293, name = "A Sample of Slime...", name_fr = "Un échantillon de Limon...", level = 52, requiredLevel = 48, raceMask = 8589934770,
@@ -23493,6 +23690,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak with Shadowmaster Vivian Lagrave in Kargath.", objective_fr = "Parler à la maîtresse des ombres Vivian Lagrave à Kargath.",
             start = { kind = "npc", id = 5204, name = "Apothecary Zinge", name_fr = "Apothicaire Zinge", areaID = 1497, uiMapID = 1458, x = 50.14, y = 67.97 },
             nextQuest = { id = 4134, name = "Lost Thunderbrew Recipe", name_fr = "La recette perdue de Thunderbrew" },
+            breadcrumbTargets = { { id = 4134, name = "Lost Thunderbrew Recipe", name_fr = "La recette perdue de Thunderbrew" } },
         },
         [4294] = {
             id = 4294, name = "... and a Batch of Ooze", name_fr = "... et un échantillon de Limon", level = 56, requiredLevel = 48, raceMask = 8589934770,
@@ -23570,6 +23768,7 @@ FQJ.Zones.zone_1497 = {
             id = 7024, name = "Great-father Winter is Here!", name_fr = "Grand-père Hiver est ici !", level = 60, requiredLevel = 10, raceMask = 8589934770,
             objective = "Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Orgrimmar.", objective_fr = "Allez voir Grand-père Hiver. Il se trouve près des Gourmandises Fumebois à Orgrimmar.",
             start = { kind = "npc", id = 13429, name = "Nardstrum Copperpinch", name_fr = "Nardstrum Copperpinch", areaID = 1497, uiMapID = 1458, x = 68.24, y = 38.86 },
+            breadcrumbTargets = { { id = 6962, name = "Treats for Great-father Winter", name_fr = "Des friandises pour Grand-père Hiver" } },
         },
         [7022] = {
             id = 7022, name = "Greatfather Winter is Here!", name_fr = "Grandpère Hiver est ici !", level = 60, requiredLevel = 10, raceMask = 4294967373,
@@ -23614,18 +23813,21 @@ FQJ.Zones.zone_1497 = {
             objective = "Talk to the Lunar Festival Harbinger in the Valley of Wisdom in Orgrimmar. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la messagère de la Fête lunaire dans la Vallée de la sagesse à Orgrimmar. Vous pouvez aussi parler aux messagères de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15891, name = "Lunar Festival Herald", name_fr = "Héraut de la fête lunaire", areaID = 1497, uiMapID = 1458, x = 66.01, y = 37.49 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [8874] = {
             id = 8874, name = "The Lunar Festival", name_fr = "La fête lunaire", level = 60, requiredLevel = 1, raceMask = 8589934770,
             objective = "Talk to the Lunar Festival Harbinger in the entrance to the Undercity. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la Messagère de la Fête lunaire à l'entrée de Fossoyeuse. Vous pouvez aussi parler aux messagères de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15891, name = "Lunar Festival Herald", name_fr = "Héraut de la fête lunaire", areaID = 1497, uiMapID = 1458, x = 66.01, y = 37.49 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [8875] = {
             id = 8875, name = "The Lunar Festival", name_fr = "La fête lunaire", level = 60, requiredLevel = 1, raceMask = 8589934770,
             objective = "Talk to the Lunar Festival Harbinger at the Elder Rise in Thunder Bluff. You can also talk to Lunar Festival Harbingers in other capital cities.", objective_fr = "Parler à la Messagère de la Fête lunaire à la Cime des Anciens des Pitons-du-Tonnerre. Vous pouvez aussi parler aux messagers de la Fête lunaire des autres capitales.",
             start = { kind = "npc", id = 15891, name = "Lunar Festival Herald", name_fr = "Héraut de la fête lunaire", areaID = 1497, uiMapID = 1458, x = 66.01, y = 37.49 },
             nextQuest = { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" },
+            breadcrumbTargets = { { id = 8867, name = "Lunar Fireworks", name_fr = "Le feu d'artifice lunaire" } },
         },
         [8984] = {
             id = 8984, name = "The Source Revealed", name_fr = "La source est découverte !", level = 60, requiredLevel = 1, raceMask = 8589934770,
@@ -23659,6 +23861,7 @@ FQJ.Zones.zone_1497 = {
             objective = "Speak with Shadowmage Vivian Lagrave.", objective_fr = "Parler à l'ombremage Vivian Lagrave.",
             start = { kind = "npc", id = 5204, name = "Apothecary Zinge", name_fr = "Apothicaire Zinge", areaID = 1497, uiMapID = 1458, x = 50.14, y = 67.97 },
             nextQuest = { id = 4768, name = "The Darkstone Tablet", name_fr = "La tablette de Darkstone" },
+            breadcrumbTargets = { { id = 4768, name = "The Darkstone Tablet", name_fr = "La tablette de Darkstone" } },
         },
         [8980] = {
             id = 8980, name = "Zinge's Assessment", name_fr = "L'évaluation de Zinge", level = 60, requiredLevel = 1,
@@ -23842,6 +24045,7 @@ FQJ.Zones.zone_2597 = {
             id = 7241, name = "In Defense of Frostwolf", name_fr = "La défense des Frostwolf", level = 60, requiredLevel = 51, raceMask = 8589934770,
             objective = "Venture to Alterac Valley, located in the Alterac Mountains. Find and speak with Warmaster Laggrond - who stands outside the tunnel entrance - to begin your career as a soldier of Frostwolf. You will find Alterac Valley north of Tarren Mill at the base of the Alterac Mountains.", objective_fr = "Rendez-vous dans la vallée d'Alterac, dans les contreforts d'Hillsbrad. Trouvez le maître de guerre Laggrond, parlez-lui et commencez votre carrière comme soldat Frostwolf.",
             start = { kind = "npc", id = 13842, name = "Frostwolf Ambassador Rokhstrom", name_fr = "Ambassadrice Rokhstrom des Frostwolf", areaID = 1637, uiMapID = 1454, x = 49.61, y = 71.19 },
+            breadcrumbTargets = { { id = 7161, name = "Proving Grounds", name_fr = "Montrer sa valeur" } },
         },
         [8369] = {
             id = 8369, name = "Invaders of Alterac Valley", name_fr = "Les envahisseurs de la vallée d'Alterac", level = 60, requiredLevel = 51, raceMask = 8589934770,
@@ -23953,6 +24157,7 @@ FQJ.Zones.zone_2597 = {
             id = 7123, name = "Speak with our Quartermaster", name_fr = "Parlez à notre Intendant", level = 60, requiredLevel = 51, raceMask = 8589934770,
             objective = "Speak with the Frostwolf Quartermaster.", objective_fr = "Parlez à l’Intendant Frostwolf.",
             start = { kind = "npc", id = 13798, name = "Jotek", name_fr = "Jotek", areaID = 2597, uiMapID = 1459, x = 50.78, y = 81.39 },
+            breadcrumbTargets = { { id = 7124, name = "Capture a Mine", name_fr = "Prendre une mine" } },
         },
         [7221] = {
             id = 7221, name = "Speak with Prospector Stonehewer", name_fr = "Discuter avec la prospectrice Stonehewer", level = 60, requiredLevel = 51, raceMask = 4294967373,
@@ -24015,6 +24220,7 @@ FQJ.Zones.zone_2597 = {
             id = 7121, name = "The Quartermaster", name_fr = "L'intendant", level = 60, requiredLevel = 51, raceMask = 4294967373,
             objective = "Speak with the Stormpike Quartermaster.", objective_fr = "Parlez à l’Intendant Stormpike.",
             start = { kind = "npc", id = 13797, name = "Mountaineer Boombellow", name_fr = "Montagnard Boombellow", areaID = 2597, uiMapID = 1459, x = 45.59, y = 16.71 },
+            breadcrumbTargets = { { id = 7122, name = "Capture a Mine", name_fr = "Prendre une mine" } },
         },
         [7381] = {
             id = 7381, name = "The Return of Korrak", name_fr = "Le retour de Korrak", level = 60, requiredLevel = 51, raceMask = 8589934770, special = true,
@@ -24025,6 +24231,7 @@ FQJ.Zones.zone_2597 = {
             id = 7261, name = "The Sovereign Imperative", name_fr = "L'impératif souverain", level = 60, requiredLevel = 51, raceMask = 4294967373,
             objective = "Travel to Alterac Valley in the Hillsbrad Foothills. Outside of the entrance tunnel, find and speak with Lieutenant Haggerdin.  For the glory of Bronzebeard!", objective_fr = "Rendez-vous dans la vallée d'Alterac, dans les contreforts d'Hillsbrad. Présentez-vous au lieutenant Haggerdin.  Pour la gloire de Bronzebeard !",
             start = { kind = "npc", id = 13843, name = "Lieutenant Rotimer", name_fr = "Lieutenant Rotimer", areaID = 1537, uiMapID = 1455, x = 32.21, y = 63.26 },
+            breadcrumbTargets = { { id = 7162, name = "Proving Grounds", name_fr = "Montrer sa valeur" } },
         },
         [7101] = {
             id = 7101, name = "Towers and Bunkers", name_fr = "Tours et fortins", level = 60, requiredLevel = 51, raceMask = 8589934770,

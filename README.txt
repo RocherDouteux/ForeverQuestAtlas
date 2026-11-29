@@ -1,4 +1,4 @@
-Forever Quest Atlas 1.5.1
+Forever Quest Atlas 1.5.2
 
 Complete English/French zone browser for WoW Forever.
 
