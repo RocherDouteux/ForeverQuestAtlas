@@ -29,7 +29,9 @@ zones.
 
 ## Installation
 
-1. Download the `ForeverQuestAtlas` install ZIP.
+Install [Forever Quest Atlas on CurseForge](https://www.curseforge.com/wow/addons/forever-quest-atlas), or follow these steps to install it manually:
+
+1. Download the `ForeverQuestAtlas` ZIP from the CurseForge Files tab.
 2. Extract it into your WoW Forever `Interface/AddOns` directory.
 3. Confirm that the final path is `Interface/AddOns/ForeverQuestAtlas`.
 4. Restart the game or enter `/reload`.
